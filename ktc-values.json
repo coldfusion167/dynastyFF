@@ -1,2107 +1,2112 @@
 {
   "Jahmyr Gibbs": {
-    "ktc": 11608,
+    "ktc": 11601,
     "action": "Market Hold",
-    "notes": "Live Consensus Value: 11,608 pts"
+    "notes": "Live Consensus Value: 11,601 pts"
   },
   "Jaxon Smith-Njigba": {
-    "ktc": 10392,
+    "ktc": 10456,
     "action": "Market Hold",
-    "notes": "Live Consensus Value: 10,392 pts"
+    "notes": "Live Consensus Value: 10,456 pts"
   },
   "Bijan Robinson": {
-    "ktc": 9630,
+    "ktc": 9664,
     "action": "Market Hold",
-    "notes": "Live Consensus Value: 9,630 pts"
+    "notes": "Live Consensus Value: 9,664 pts"
   },
   "Ja'Marr Chase": {
-    "ktc": 9118,
+    "ktc": 9016,
     "action": "Market Hold",
-    "notes": "Live Consensus Value: 9,118 pts"
+    "notes": "Live Consensus Value: 9,016 pts"
   },
   "Amon-Ra St. Brown": {
-    "ktc": 7349,
+    "ktc": 7432,
     "action": "Market Hold",
-    "notes": "Live Consensus Value: 7,349 pts"
+    "notes": "Live Consensus Value: 7,432 pts"
   },
   "CeeDee Lamb": {
-    "ktc": 7119,
+    "ktc": 7116,
     "action": "Market Hold",
-    "notes": "Live Consensus Value: 7,119 pts"
-  },
-  "Brock Bowers": {
-    "ktc": 6815,
-    "action": "Market Hold",
-    "notes": "Live Consensus Value: 6,815 pts"
+    "notes": "Live Consensus Value: 7,116 pts"
   },
   "Malik Nabers": {
-    "ktc": 6705,
+    "ktc": 6842,
     "action": "Market Hold",
-    "notes": "Live Consensus Value: 6,705 pts"
+    "notes": "Live Consensus Value: 6,842 pts"
+  },
+  "Brock Bowers": {
+    "ktc": 6805,
+    "action": "Market Hold",
+    "notes": "Live Consensus Value: 6,805 pts"
+  },
+  "Puka Nacua": {
+    "ktc": 6321,
+    "action": "Market Hold",
+    "notes": "Live Consensus Value: 6,321 pts"
   },
   "Kenneth Walker III": {
     "ktc": 9012,
     "action": "Elite Anchor / Do Not Sell",
     "notes": "Top-tier RB in Kansas City."
   },
-  "Puka Nacua": {
-    "ktc": 6383,
-    "action": "Market Hold",
-    "notes": "Live Consensus Value: 6,383 pts"
-  },
   "Justin Jefferson": {
-    "ktc": 5830,
+    "ktc": 5919,
     "action": "Trade Asset",
-    "notes": "Live Consensus Value: 5,830 pts"
+    "notes": "Live Consensus Value: 5,919 pts"
   },
   "James Cook III": {
-    "ktc": 5753,
+    "ktc": 5687,
     "action": "Trade Asset",
-    "notes": "Live Consensus Value: 5,753 pts"
+    "notes": "Live Consensus Value: 5,687 pts"
   },
   "Trey McBride": {
-    "ktc": 5727,
+    "ktc": 5647,
     "action": "Trade Asset",
-    "notes": "Live Consensus Value: 5,727 pts"
-  },
-  "Jeremiyah Love": {
-    "ktc": 5439,
-    "action": "Trade Asset",
-    "notes": "Live Consensus Value: 5,439 pts"
+    "notes": "Live Consensus Value: 5,647 pts"
   },
   "Ashton Jeanty": {
-    "ktc": 5404,
+    "ktc": 5357,
     "action": "Trade Asset",
-    "notes": "Live Consensus Value: 5,404 pts"
+    "notes": "Live Consensus Value: 5,357 pts"
   },
   "Josh Allen": {
-    "ktc": 5327,
+    "ktc": 5287,
     "action": "Trade Asset",
-    "notes": "Live Consensus Value: 5,327 pts"
+    "notes": "Live Consensus Value: 5,287 pts"
+  },
+  "Jeremiyah Love": {
+    "ktc": 5231,
+    "action": "Trade Asset",
+    "notes": "Live Consensus Value: 5,231 pts"
   },
   "Bucky Irving": {
-    "ktc": 5085,
+    "ktc": 5231,
     "action": "Trade Asset",
-    "notes": "Live Consensus Value: 5,085 pts"
-  },
-  "Drake London": {
-    "ktc": 4856,
-    "action": "Trade Asset",
-    "notes": "Live Consensus Value: 4,856 pts"
-  },
-  "Matthew Golden": {
-    "ktc": 4786,
-    "action": "Trade Asset",
-    "notes": "Live Consensus Value: 4,786 pts"
+    "notes": "Live Consensus Value: 5,231 pts"
   },
   "Christian McCaffrey": {
-    "ktc": 4762,
+    "ktc": 4969,
     "action": "Trade Asset",
-    "notes": "Live Consensus Value: 4,762 pts"
+    "notes": "Live Consensus Value: 4,969 pts"
+  },
+  "Drake London": {
+    "ktc": 4854,
+    "action": "Trade Asset",
+    "notes": "Live Consensus Value: 4,854 pts"
   },
   "2027 1st (Early)": {
-    "ktc": 4750,
+    "ktc": 4788,
     "action": "Trade Asset",
-    "notes": "Live Consensus Value: 4,750 pts"
+    "notes": "Live Consensus Value: 4,788 pts"
   },
-  "Parker Washington": {
-    "ktc": 4589,
+  "Matthew Golden": {
+    "ktc": 4765,
     "action": "Trade Asset",
-    "notes": "Live Consensus Value: 4,589 pts"
-  },
-  "Chris Olave": {
-    "ktc": 4486,
-    "action": "Trade Asset",
-    "notes": "Live Consensus Value: 4,486 pts"
-  },
-  "George Pickens": {
-    "ktc": 4469,
-    "action": "Trade Asset",
-    "notes": "Live Consensus Value: 4,469 pts"
-  },
-  "Tetairoa McMillan": {
-    "ktc": 4422,
-    "action": "Trade Asset",
-    "notes": "Live Consensus Value: 4,422 pts"
-  },
-  "De'Von Achane": {
-    "ktc": 4409,
-    "action": "Trade Asset",
-    "notes": "Live Consensus Value: 4,409 pts"
-  },
-  "Joe Burrow": {
-    "ktc": 4399,
-    "action": "Trade Asset",
-    "notes": "Live Consensus Value: 4,399 pts"
-  },
-  "Nico Collins": {
-    "ktc": 4319,
-    "action": "Trade Asset",
-    "notes": "Live Consensus Value: 4,319 pts"
-  },
-  "Zay Flowers": {
-    "ktc": 4310,
-    "action": "Trade Asset",
-    "notes": "Live Consensus Value: 4,310 pts"
-  },
-  "Christian Watson": {
-    "ktc": 4278,
-    "action": "Trade Asset",
-    "notes": "Live Consensus Value: 4,278 pts"
-  },
-  "Tee Higgins": {
-    "ktc": 4267,
-    "action": "Trade Asset",
-    "notes": "Live Consensus Value: 4,267 pts"
+    "notes": "Live Consensus Value: 4,765 pts"
   },
   "Jonathan Taylor": {
-    "ktc": 4223,
+    "ktc": 4499,
     "action": "Trade Asset",
-    "notes": "Live Consensus Value: 4,223 pts"
+    "notes": "Live Consensus Value: 4,499 pts"
   },
-  "Luther Burden III": {
-    "ktc": 4090,
+  "Chris Olave": {
+    "ktc": 4494,
     "action": "Trade Asset",
-    "notes": "Live Consensus Value: 4,090 pts"
+    "notes": "Live Consensus Value: 4,494 pts"
+  },
+  "Joe Burrow": {
+    "ktc": 4394,
+    "action": "Trade Asset",
+    "notes": "Live Consensus Value: 4,394 pts"
+  },
+  "Zay Flowers": {
+    "ktc": 4384,
+    "action": "Trade Asset",
+    "notes": "Live Consensus Value: 4,384 pts"
+  },
+  "Parker Washington": {
+    "ktc": 4371,
+    "action": "Trade Asset",
+    "notes": "Live Consensus Value: 4,371 pts"
+  },
+  "De'Von Achane": {
+    "ktc": 4368,
+    "action": "Trade Asset",
+    "notes": "Live Consensus Value: 4,368 pts"
+  },
+  "Tetairoa McMillan": {
+    "ktc": 4322,
+    "action": "Trade Asset",
+    "notes": "Live Consensus Value: 4,322 pts"
+  },
+  "George Pickens": {
+    "ktc": 4313,
+    "action": "Trade Asset",
+    "notes": "Live Consensus Value: 4,313 pts"
+  },
+  "Christian Watson": {
+    "ktc": 4193,
+    "action": "Trade Asset",
+    "notes": "Live Consensus Value: 4,193 pts"
+  },
+  "Nico Collins": {
+    "ktc": 4176,
+    "action": "Trade Asset",
+    "notes": "Live Consensus Value: 4,176 pts"
   },
   "Jonah Coleman": {
-    "ktc": 4069,
+    "ktc": 4156,
     "action": "Trade Asset",
-    "notes": "Live Consensus Value: 4,069 pts"
+    "notes": "Live Consensus Value: 4,156 pts"
+  },
+  "Luther Burden III": {
+    "ktc": 4137,
+    "action": "Trade Asset",
+    "notes": "Live Consensus Value: 4,137 pts"
+  },
+  "Tee Higgins": {
+    "ktc": 4051,
+    "action": "Trade Asset",
+    "notes": "Live Consensus Value: 4,051 pts"
   },
   "Caleb Williams": {
-    "ktc": 4009,
+    "ktc": 4048,
     "action": "Trade Asset",
-    "notes": "Live Consensus Value: 4,009 pts"
+    "notes": "Live Consensus Value: 4,048 pts"
   },
   "Javonte Williams": {
-    "ktc": 3898,
+    "ktc": 4008,
     "action": "Trade Asset",
-    "notes": "Live Consensus Value: 3,898 pts"
-  },
-  "Colston Loveland": {
-    "ktc": 3888,
-    "action": "Trade Asset",
-    "notes": "Live Consensus Value: 3,888 pts"
+    "notes": "Live Consensus Value: 4,008 pts"
   },
   "Chuba Hubbard": {
-    "ktc": 3852,
+    "ktc": 3872,
     "action": "Trade Asset",
-    "notes": "Live Consensus Value: 3,852 pts"
-  },
-  "Breece Hall": {
-    "ktc": 3844,
-    "action": "Trade Asset",
-    "notes": "Live Consensus Value: 3,844 pts"
+    "notes": "Live Consensus Value: 3,872 pts"
   },
   "Garrett Wilson": {
-    "ktc": 3834,
+    "ktc": 3801,
     "action": "Trade Asset",
-    "notes": "Live Consensus Value: 3,834 pts"
+    "notes": "Live Consensus Value: 3,801 pts"
   },
-  "Bhayshul Tuten": {
-    "ktc": 3711,
+  "Colston Loveland": {
+    "ktc": 3777,
     "action": "Trade Asset",
-    "notes": "Live Consensus Value: 3,711 pts"
+    "notes": "Live Consensus Value: 3,777 pts"
+  },
+  "Breece Hall": {
+    "ktc": 3655,
+    "action": "Trade Asset",
+    "notes": "Live Consensus Value: 3,655 pts"
   },
   "Carnell Tate": {
-    "ktc": 3616,
+    "ktc": 3620,
     "action": "Trade Asset",
-    "notes": "Live Consensus Value: 3,616 pts"
+    "notes": "Live Consensus Value: 3,620 pts"
+  },
+  "Bhayshul Tuten": {
+    "ktc": 3602,
+    "action": "Trade Asset",
+    "notes": "Live Consensus Value: 3,602 pts"
   },
   "Brock Purdy": {
-    "ktc": 3463,
+    "ktc": 3379,
     "action": "Trade Asset",
-    "notes": "Live Consensus Value: 3,463 pts"
-  },
-  "Drake Maye": {
-    "ktc": 3452,
-    "action": "Trade Asset",
-    "notes": "Live Consensus Value: 3,452 pts"
-  },
-  "Isaiah Likely": {
-    "ktc": 3394,
-    "action": "Trade Asset",
-    "notes": "Live Consensus Value: 3,394 pts"
-  },
-  "Trevor Lawrence": {
-    "ktc": 3343,
-    "action": "Trade Asset",
-    "notes": "Live Consensus Value: 3,343 pts"
-  },
-  "Harold Fannin Jr.": {
-    "ktc": 3284,
-    "action": "Trade Asset",
-    "notes": "Live Consensus Value: 3,284 pts"
-  },
-  "Chase Brown": {
-    "ktc": 3261,
-    "action": "Trade Asset",
-    "notes": "Live Consensus Value: 3,261 pts"
-  },
-  "Omarion Hampton": {
-    "ktc": 3217,
-    "action": "Trade Asset",
-    "notes": "Live Consensus Value: 3,217 pts"
+    "notes": "Live Consensus Value: 3,379 pts"
   },
   "D'Andre Swift": {
-    "ktc": 3190,
+    "ktc": 3338,
     "action": "Trade Asset",
-    "notes": "Live Consensus Value: 3,190 pts"
+    "notes": "Live Consensus Value: 3,338 pts"
   },
-  "Jordyn Tyson": {
-    "ktc": 3178,
+  "Drake Maye": {
+    "ktc": 3329,
     "action": "Trade Asset",
-    "notes": "Live Consensus Value: 3,178 pts"
+    "notes": "Live Consensus Value: 3,329 pts"
   },
-  "Kyren Williams": {
-    "ktc": 3143,
+  "DeVonta Smith": {
+    "ktc": 3322,
     "action": "Trade Asset",
-    "notes": "Live Consensus Value: 3,143 pts"
+    "notes": "Live Consensus Value: 3,322 pts"
+  },
+  "Isaiah Likely": {
+    "ktc": 3240,
+    "action": "Trade Asset",
+    "notes": "Live Consensus Value: 3,240 pts"
+  },
+  "Trevor Lawrence": {
+    "ktc": 3232,
+    "action": "Trade Asset",
+    "notes": "Live Consensus Value: 3,232 pts"
+  },
+  "Chase Brown": {
+    "ktc": 3186,
+    "action": "Trade Asset",
+    "notes": "Live Consensus Value: 3,186 pts"
   },
   "2027 1st (Mid)": {
-    "ktc": 3128,
+    "ktc": 3153,
     "action": "Trade Asset",
-    "notes": "Live Consensus Value: 3,128 pts"
+    "notes": "Live Consensus Value: 3,153 pts"
   },
-  "Jayden Daniels": {
+  "Omarion Hampton": {
+    "ktc": 3151,
+    "action": "Trade Asset",
+    "notes": "Live Consensus Value: 3,151 pts"
+  },
+  "Harold Fannin Jr.": {
+    "ktc": 3144,
+    "action": "Trade Asset",
+    "notes": "Live Consensus Value: 3,144 pts"
+  },
+  "Jordyn Tyson": {
+    "ktc": 3139,
+    "action": "Trade Asset",
+    "notes": "Live Consensus Value: 3,139 pts"
+  },
+  "Patrick Mahomes": {
     "ktc": 3127,
     "action": "Trade Asset",
     "notes": "Live Consensus Value: 3,127 pts"
   },
-  "DeVonta Smith": {
-    "ktc": 3109,
+  "Kyren Williams": {
+    "ktc": 3114,
     "action": "Trade Asset",
-    "notes": "Live Consensus Value: 3,109 pts"
+    "notes": "Live Consensus Value: 3,114 pts"
   },
-  "Cam Skattebo": {
-    "ktc": 3072,
+  "Jayden Daniels": {
+    "ktc": 3096,
     "action": "Trade Asset",
-    "notes": "Live Consensus Value: 3,072 pts"
+    "notes": "Live Consensus Value: 3,096 pts"
   },
   "Quinshon Judkins": {
-    "ktc": 3071,
+    "ktc": 3087,
     "action": "Trade Asset",
-    "notes": "Live Consensus Value: 3,071 pts"
-  },
-  "Patrick Mahomes": {
-    "ktc": 3068,
-    "action": "Trade Asset",
-    "notes": "Live Consensus Value: 3,068 pts"
-  },
-  "Emmett Johnson": {
-    "ktc": 3043,
-    "action": "Trade Asset",
-    "notes": "Live Consensus Value: 3,043 pts"
+    "notes": "Live Consensus Value: 3,087 pts"
   },
   "Blake Corum": {
-    "ktc": 2979,
+    "ktc": 3004,
     "action": "Trade Asset",
-    "notes": "Live Consensus Value: 2,979 pts"
+    "notes": "Live Consensus Value: 3,004 pts"
+  },
+  "Emmett Johnson": {
+    "ktc": 2953,
+    "action": "Trade Asset",
+    "notes": "Live Consensus Value: 2,953 pts"
   },
   "Tyler Warren": {
-    "ktc": 2916,
+    "ktc": 2874,
     "action": "Trade Asset",
-    "notes": "Live Consensus Value: 2,916 pts"
+    "notes": "Live Consensus Value: 2,874 pts"
   },
-  "Derrick Henry": {
+  "Cam Skattebo": {
+    "ktc": 2871,
+    "action": "Trade Asset",
+    "notes": "Live Consensus Value: 2,871 pts"
+  },
+  "Emeka Egbuka": {
+    "ktc": 2843,
+    "action": "Trade Asset",
+    "notes": "Live Consensus Value: 2,843 pts"
+  },
+  "Rome Odunze": {
+    "ktc": 2825,
+    "action": "Trade Asset",
+    "notes": "Live Consensus Value: 2,825 pts"
+  },
+  "Sam LaPorta": {
+    "ktc": 2817,
+    "action": "Trade Asset",
+    "notes": "Live Consensus Value: 2,817 pts"
+  },
+  "C.J. Stroud": {
     "ktc": 2777,
     "action": "Trade Asset",
     "notes": "Live Consensus Value: 2,777 pts"
   },
-  "Jordan Love": {
-    "ktc": 2774,
-    "action": "Trade Asset",
-    "notes": "Live Consensus Value: 2,774 pts"
-  },
-  "Jameson Williams": {
-    "ktc": 2772,
-    "action": "Trade Asset",
-    "notes": "Live Consensus Value: 2,772 pts"
-  },
-  "Emeka Egbuka": {
-    "ktc": 2767,
-    "action": "Trade Asset",
-    "notes": "Live Consensus Value: 2,767 pts"
-  },
-  "Sam LaPorta": {
-    "ktc": 2749,
-    "action": "Trade Asset",
-    "notes": "Live Consensus Value: 2,749 pts"
-  },
   "Lamar Jackson": {
-    "ktc": 2742,
+    "ktc": 2747,
     "action": "Trade Asset",
-    "notes": "Live Consensus Value: 2,742 pts"
+    "notes": "Live Consensus Value: 2,747 pts"
   },
   "2027 1st": {
-    "ktc": 2716,
+    "ktc": 2735,
     "action": "Trade Asset",
-    "notes": "Live Consensus Value: 2,716 pts"
+    "notes": "Live Consensus Value: 2,735 pts"
   },
-  "KC Concepcion Jr.": {
-    "ktc": 2709,
+  "Derrick Henry": {
+    "ktc": 2724,
     "action": "Trade Asset",
-    "notes": "Live Consensus Value: 2,709 pts"
+    "notes": "Live Consensus Value: 2,724 pts"
   },
-  "Rome Odunze": {
-    "ktc": 2707,
+  "Jameson Williams": {
+    "ktc": 2721,
     "action": "Trade Asset",
-    "notes": "Live Consensus Value: 2,707 pts"
+    "notes": "Live Consensus Value: 2,721 pts"
   },
-  "C.J. Stroud": {
-    "ktc": 2695,
+  "Jordan Love": {
+    "ktc": 2705,
     "action": "Trade Asset",
-    "notes": "Live Consensus Value: 2,695 pts"
-  },
-  "Jaylen Warren": {
-    "ktc": 2679,
-    "action": "Trade Asset",
-    "notes": "Live Consensus Value: 2,679 pts"
-  },
-  "Ladd McConkey": {
-    "ktc": 2649,
-    "action": "Trade Asset",
-    "notes": "Live Consensus Value: 2,649 pts"
-  },
-  "Jadarian Price": {
-    "ktc": 2600,
-    "action": "Trade Asset",
-    "notes": "Live Consensus Value: 2,600 pts"
+    "notes": "Live Consensus Value: 2,705 pts"
   },
   "Rashee Rice": {
-    "ktc": 2552,
+    "ktc": 2704,
     "action": "Trade Asset",
-    "notes": "Live Consensus Value: 2,552 pts"
+    "notes": "Live Consensus Value: 2,704 pts"
   },
-  "George Kittle": {
-    "ktc": 2549,
+  "KC Concepcion Jr.": {
+    "ktc": 2694,
     "action": "Trade Asset",
-    "notes": "Live Consensus Value: 2,549 pts"
+    "notes": "Live Consensus Value: 2,694 pts"
   },
-  "Saquon Barkley": {
-    "ktc": 2505,
+  "Jadarian Price": {
+    "ktc": 2618,
     "action": "Trade Asset",
-    "notes": "Live Consensus Value: 2,505 pts"
+    "notes": "Live Consensus Value: 2,618 pts"
   },
-  "Tucker Kraft": {
-    "ktc": 2459,
+  "Jaylen Warren": {
+    "ktc": 2576,
     "action": "Trade Asset",
-    "notes": "Live Consensus Value: 2,459 pts"
+    "notes": "Live Consensus Value: 2,576 pts"
   },
-  "2027 1st (Late)": {
-    "ktc": 2449,
+  "Ladd McConkey": {
+    "ktc": 2561,
     "action": "Trade Asset",
-    "notes": "Live Consensus Value: 2,449 pts"
-  },
-  "Fernando Mendoza": {
-    "ktc": 2422,
-    "action": "Trade Asset",
-    "notes": "Live Consensus Value: 2,422 pts"
-  },
-  "Denzel Boston": {
-    "ktc": 2376,
-    "action": "Trade Asset",
-    "notes": "Live Consensus Value: 2,376 pts"
+    "notes": "Live Consensus Value: 2,561 pts"
   },
   "Makai Lemon": {
-    "ktc": 2375,
+    "ktc": 2474,
     "action": "Trade Asset",
-    "notes": "Live Consensus Value: 2,375 pts"
+    "notes": "Live Consensus Value: 2,474 pts"
+  },
+  "2027 1st (Late)": {
+    "ktc": 2468,
+    "action": "Trade Asset",
+    "notes": "Live Consensus Value: 2,468 pts"
+  },
+  "George Kittle": {
+    "ktc": 2456,
+    "action": "Trade Asset",
+    "notes": "Live Consensus Value: 2,456 pts"
   },
   "Dak Prescott": {
-    "ktc": 2327,
+    "ktc": 2444,
     "action": "Trade Asset",
-    "notes": "Live Consensus Value: 2,327 pts"
+    "notes": "Live Consensus Value: 2,444 pts"
+  },
+  "Saquon Barkley": {
+    "ktc": 2378,
+    "action": "Trade Asset",
+    "notes": "Live Consensus Value: 2,378 pts"
+  },
+  "Fernando Mendoza": {
+    "ktc": 2377,
+    "action": "Trade Asset",
+    "notes": "Live Consensus Value: 2,377 pts"
+  },
+  "Tucker Kraft": {
+    "ktc": 2373,
+    "action": "Trade Asset",
+    "notes": "Live Consensus Value: 2,373 pts"
   },
   "Josh Jacobs": {
-    "ktc": 2256,
+    "ktc": 2314,
     "action": "Trade Asset",
-    "notes": "Live Consensus Value: 2,256 pts"
+    "notes": "Live Consensus Value: 2,314 pts"
   },
-  "DJ Moore": {
-    "ktc": 2204,
+  "Denzel Boston": {
+    "ktc": 2295,
     "action": "Trade Asset",
-    "notes": "Live Consensus Value: 2,204 pts"
+    "notes": "Live Consensus Value: 2,295 pts"
   },
   "Tony Pollard": {
-    "ktc": 2199,
+    "ktc": 2240,
     "action": "Trade Asset",
-    "notes": "Live Consensus Value: 2,199 pts"
+    "notes": "Live Consensus Value: 2,240 pts"
   },
-  "2028 1st": {
-    "ktc": 2177,
+  "DJ Moore": {
+    "ktc": 2216,
     "action": "Trade Asset",
-    "notes": "Live Consensus Value: 2,177 pts"
-  },
-  "Omar Cooper Jr.": {
-    "ktc": 2170,
-    "action": "Trade Asset",
-    "notes": "Live Consensus Value: 2,170 pts"
-  },
-  "Antonio Williams": {
-    "ktc": 2160,
-    "action": "Trade Asset",
-    "notes": "Live Consensus Value: 2,160 pts"
-  },
-  "Davante Adams": {
-    "ktc": 2141,
-    "action": "Trade Asset",
-    "notes": "Live Consensus Value: 2,141 pts"
-  },
-  "Mike Evans": {
-    "ktc": 2136,
-    "action": "Trade Asset",
-    "notes": "Live Consensus Value: 2,136 pts"
+    "notes": "Live Consensus Value: 2,216 pts"
   },
   "Michael Wilson": {
-    "ktc": 2114,
+    "ktc": 2184,
     "action": "Trade Asset",
-    "notes": "Live Consensus Value: 2,114 pts"
+    "notes": "Live Consensus Value: 2,184 pts"
+  },
+  "2028 1st": {
+    "ktc": 2173,
+    "action": "Trade Asset",
+    "notes": "Live Consensus Value: 2,173 pts"
   },
   "Zach Charbonnet": {
-    "ktc": 2114,
+    "ktc": 2144,
     "action": "Trade Asset",
-    "notes": "Live Consensus Value: 2,114 pts"
+    "notes": "Live Consensus Value: 2,144 pts"
+  },
+  "Antonio Williams": {
+    "ktc": 2131,
+    "action": "Trade Asset",
+    "notes": "Live Consensus Value: 2,131 pts"
   },
   "Jared Goff": {
-    "ktc": 2107,
+    "ktc": 2116,
     "action": "Trade Asset",
-    "notes": "Live Consensus Value: 2,107 pts"
+    "notes": "Live Consensus Value: 2,116 pts"
+  },
+  "Davante Adams": {
+    "ktc": 2111,
+    "action": "Trade Asset",
+    "notes": "Live Consensus Value: 2,111 pts"
+  },
+  "Omar Cooper Jr.": {
+    "ktc": 2101,
+    "action": "Trade Asset",
+    "notes": "Live Consensus Value: 2,101 pts"
   },
   "Jaxson Dart": {
-    "ktc": 2104,
+    "ktc": 2087,
     "action": "Trade Asset",
-    "notes": "Live Consensus Value: 2,104 pts"
-  },
-  "Travis Etienne Jr.": {
-    "ktc": 2072,
-    "action": "Trade Asset",
-    "notes": "Live Consensus Value: 2,072 pts"
-  },
-  "Braelon Allen": {
-    "ktc": 2030,
-    "action": "Trade Asset",
-    "notes": "Live Consensus Value: 2,030 pts"
-  },
-  "A.J. Brown": {
-    "ktc": 2010,
-    "action": "Trade Asset",
-    "notes": "Live Consensus Value: 2,010 pts"
-  },
-  "2027 2nd (Early)": {
-    "ktc": 2000,
-    "action": "Trade Asset",
-    "notes": "Live Consensus Value: 2,000 pts"
+    "notes": "Live Consensus Value: 2,087 pts"
   },
   "TreVeyon Henderson": {
-    "ktc": 1955,
+    "ktc": 2057,
     "action": "Trade Asset",
-    "notes": "Live Consensus Value: 1,955 pts"
+    "notes": "Live Consensus Value: 2,057 pts"
   },
-  "Kenyon Sadiq": {
-    "ktc": 1946,
+  "Travis Etienne Jr.": {
+    "ktc": 2044,
     "action": "Trade Asset",
-    "notes": "Live Consensus Value: 1,946 pts"
+    "notes": "Live Consensus Value: 2,044 pts"
+  },
+  "A.J. Brown": {
+    "ktc": 2031,
+    "action": "Trade Asset",
+    "notes": "Live Consensus Value: 2,031 pts"
+  },
+  "2027 2nd (Early)": {
+    "ktc": 2016,
+    "action": "Trade Asset",
+    "notes": "Live Consensus Value: 2,016 pts"
+  },
+  "Mike Evans": {
+    "ktc": 2001,
+    "action": "Trade Asset",
+    "notes": "Live Consensus Value: 2,001 pts"
   },
   "Kyle Monangai": {
-    "ktc": 1946,
+    "ktc": 1960,
     "action": "Trade Asset",
-    "notes": "Live Consensus Value: 1,946 pts"
+    "notes": "Live Consensus Value: 1,960 pts"
   },
   "Josh Downs": {
     "ktc": 1942,
     "action": "Trade Asset",
     "notes": "Live Consensus Value: 1,942 pts"
   },
-  "Bo Nix": {
-    "ktc": 1898,
+  "Jaylen Waddle": {
+    "ktc": 1940,
     "action": "Trade Asset",
-    "notes": "Live Consensus Value: 1,898 pts"
+    "notes": "Live Consensus Value: 1,940 pts"
   },
   "Ollie Gordon II": {
-    "ktc": 1890,
+    "ktc": 1938,
     "action": "Trade Asset",
-    "notes": "Live Consensus Value: 1,890 pts"
-  },
-  "Jaylen Waddle": {
-    "ktc": 1889,
-    "action": "Trade Asset",
-    "notes": "Live Consensus Value: 1,889 pts"
-  },
-  "2029 1st": {
-    "ktc": 1831,
-    "action": "Trade Asset",
-    "notes": "Live Consensus Value: 1,831 pts"
+    "notes": "Live Consensus Value: 1,938 pts"
   },
   "Rhamondre Stevenson": {
-    "ktc": 1828,
+    "ktc": 1930,
     "action": "Trade Asset",
-    "notes": "Live Consensus Value: 1,828 pts"
+    "notes": "Live Consensus Value: 1,930 pts"
   },
-  "Dalton Kincaid": {
-    "ktc": 1819,
+  "Braelon Allen": {
+    "ktc": 1928,
     "action": "Trade Asset",
-    "notes": "Live Consensus Value: 1,819 pts"
+    "notes": "Live Consensus Value: 1,928 pts"
   },
-  "Jalen Hurts": {
-    "ktc": 1790,
+  "Kenyon Sadiq": {
+    "ktc": 1914,
     "action": "Trade Asset",
-    "notes": "Live Consensus Value: 1,790 pts"
+    "notes": "Live Consensus Value: 1,914 pts"
+  },
+  "Bo Nix": {
+    "ktc": 1883,
+    "action": "Trade Asset",
+    "notes": "Live Consensus Value: 1,883 pts"
   },
   "De'Zhaun Stribling": {
-    "ktc": 1784,
+    "ktc": 1873,
     "action": "Trade Asset",
-    "notes": "Live Consensus Value: 1,784 pts"
-  },
-  "Jalen Coker": {
-    "ktc": 1778,
-    "action": "Trade Asset",
-    "notes": "Live Consensus Value: 1,778 pts"
+    "notes": "Live Consensus Value: 1,873 pts"
   },
   "Justin Herbert": {
-    "ktc": 1769,
+    "ktc": 1821,
     "action": "Trade Asset",
-    "notes": "Live Consensus Value: 1,769 pts"
+    "notes": "Live Consensus Value: 1,821 pts"
+  },
+  "2029 1st": {
+    "ktc": 1820,
+    "action": "Trade Asset",
+    "notes": "Live Consensus Value: 1,820 pts"
+  },
+  "Marvin Harrison Jr.": {
+    "ktc": 1792,
+    "action": "Trade Asset",
+    "notes": "Live Consensus Value: 1,792 pts"
+  },
+  "Dalton Kincaid": {
+    "ktc": 1783,
+    "action": "Trade Asset",
+    "notes": "Live Consensus Value: 1,783 pts"
   },
   "Bryce Young": {
-    "ktc": 1760,
+    "ktc": 1768,
     "action": "Trade Asset",
-    "notes": "Live Consensus Value: 1,760 pts"
+    "notes": "Live Consensus Value: 1,768 pts"
   },
-  "Jordan Addison": {
-    "ktc": 1758,
+  "Jalen Coker": {
+    "ktc": 1759,
     "action": "Trade Asset",
-    "notes": "Live Consensus Value: 1,758 pts"
-  },
-  "Caleb Douglas": {
-    "ktc": 1742,
-    "action": "Trade Asset",
-    "notes": "Live Consensus Value: 1,742 pts"
+    "notes": "Live Consensus Value: 1,759 pts"
   },
   "David Montgomery": {
-    "ktc": 1732,
+    "ktc": 1759,
     "action": "Trade Asset",
-    "notes": "Live Consensus Value: 1,732 pts"
+    "notes": "Live Consensus Value: 1,759 pts"
+  },
+  "Kyle Pitts Sr.": {
+    "ktc": 1729,
+    "action": "Trade Asset",
+    "notes": "Live Consensus Value: 1,729 pts"
   },
   "Tyler Shough": {
+    "ktc": 1721,
+    "action": "Trade Asset",
+    "notes": "Live Consensus Value: 1,721 pts"
+  },
+  "Jordan Addison": {
+    "ktc": 1718,
+    "action": "Trade Asset",
+    "notes": "Live Consensus Value: 1,718 pts"
+  },
+  "Jalen Hurts": {
     "ktc": 1710,
     "action": "Trade Asset",
     "notes": "Live Consensus Value: 1,710 pts"
   },
-  "Alec Pierce": {
-    "ktc": 1708,
-    "action": "Trade Asset",
-    "notes": "Live Consensus Value: 1,708 pts"
-  },
-  "Brian Thomas Jr.": {
-    "ktc": 1705,
-    "action": "Trade Asset",
-    "notes": "Live Consensus Value: 1,705 pts"
-  },
-  "RJ Harvey": {
-    "ktc": 1691,
-    "action": "Trade Asset",
-    "notes": "Live Consensus Value: 1,691 pts"
-  },
   "2027 2nd (Mid)": {
-    "ktc": 1689,
+    "ktc": 1702,
     "action": "Trade Asset",
-    "notes": "Live Consensus Value: 1,689 pts"
+    "notes": "Live Consensus Value: 1,702 pts"
   },
   "Cam Ward": {
-    "ktc": 1683,
+    "ktc": 1693,
     "action": "Trade Asset",
-    "notes": "Live Consensus Value: 1,683 pts"
+    "notes": "Live Consensus Value: 1,693 pts"
   },
-  "Marvin Harrison Jr.": {
-    "ktc": 1683,
+  "Alec Pierce": {
+    "ktc": 1682,
     "action": "Trade Asset",
-    "notes": "Live Consensus Value: 1,683 pts"
+    "notes": "Live Consensus Value: 1,682 pts"
   },
-  "Kaelon Black": {
-    "ktc": 1680,
+  "T.J. Hockenson": {
+    "ktc": 1681,
     "action": "Trade Asset",
-    "notes": "Live Consensus Value: 1,680 pts"
+    "notes": "Live Consensus Value: 1,681 pts"
   },
-  "Kyle Pitts Sr.": {
+  "Caleb Douglas": {
     "ktc": 1678,
     "action": "Trade Asset",
     "notes": "Live Consensus Value: 1,678 pts"
   },
-  "T.J. Hockenson": {
-    "ktc": 1640,
-    "action": "Trade Asset",
-    "notes": "Live Consensus Value: 1,640 pts"
-  },
   "Germie Bernard": {
-    "ktc": 1618,
+    "ktc": 1676,
     "action": "Trade Asset",
-    "notes": "Live Consensus Value: 1,618 pts"
+    "notes": "Live Consensus Value: 1,676 pts"
+  },
+  "RJ Harvey": {
+    "ktc": 1664,
+    "action": "Trade Asset",
+    "notes": "Live Consensus Value: 1,664 pts"
+  },
+  "Brian Thomas Jr.": {
+    "ktc": 1652,
+    "action": "Trade Asset",
+    "notes": "Live Consensus Value: 1,652 pts"
   },
   "Jacory Croskey-Merritt": {
-    "ktc": 1604,
+    "ktc": 1628,
     "action": "Trade Asset",
-    "notes": "Live Consensus Value: 1,604 pts"
+    "notes": "Live Consensus Value: 1,628 pts"
   },
-  "Travis Kelce": {
-    "ktc": 1591,
+  "Kaelon Black": {
+    "ktc": 1607,
     "action": "Trade Asset",
-    "notes": "Live Consensus Value: 1,591 pts"
+    "notes": "Live Consensus Value: 1,607 pts"
   },
   "2027 2nd": {
-    "ktc": 1574,
+    "ktc": 1586,
     "action": "Trade Asset",
-    "notes": "Live Consensus Value: 1,574 pts"
+    "notes": "Live Consensus Value: 1,586 pts"
   },
   "Stefon Diggs": {
-    "ktc": 1573,
+    "ktc": 1554,
     "action": "Trade Asset",
-    "notes": "Live Consensus Value: 1,573 pts"
+    "notes": "Live Consensus Value: 1,554 pts"
   },
   "Mike Washington Jr.": {
-    "ktc": 1513,
+    "ktc": 1553,
     "action": "Trade Asset",
-    "notes": "Live Consensus Value: 1,513 pts"
+    "notes": "Live Consensus Value: 1,553 pts"
   },
-  "Brenton Strange": {
-    "ktc": 1503,
+  "Travis Kelce": {
+    "ktc": 1548,
     "action": "Trade Asset",
-    "notes": "Live Consensus Value: 1,503 pts"
+    "notes": "Live Consensus Value: 1,548 pts"
   },
   "Terrance Ferguson": {
-    "ktc": 1447,
+    "ktc": 1463,
     "action": "Trade Asset",
-    "notes": "Live Consensus Value: 1,447 pts"
+    "notes": "Live Consensus Value: 1,463 pts"
+  },
+  "Brenton Strange": {
+    "ktc": 1463,
+    "action": "Trade Asset",
+    "notes": "Live Consensus Value: 1,463 pts"
   },
   "2027 2nd (Late)": {
-    "ktc": 1443,
+    "ktc": 1454,
     "action": "Trade Asset",
-    "notes": "Live Consensus Value: 1,443 pts"
+    "notes": "Live Consensus Value: 1,454 pts"
   },
   "DK Metcalf": {
-    "ktc": 1442,
+    "ktc": 1446,
     "action": "Trade Asset",
-    "notes": "Live Consensus Value: 1,442 pts"
-  },
-  "Jayden Higgins": {
-    "ktc": 1408,
-    "action": "Trade Asset",
-    "notes": "Live Consensus Value: 1,408 pts"
+    "notes": "Live Consensus Value: 1,446 pts"
   },
   "Jakobi Meyers": {
-    "ktc": 1404,
+    "ktc": 1440,
     "action": "Trade Asset",
-    "notes": "Live Consensus Value: 1,404 pts"
+    "notes": "Live Consensus Value: 1,440 pts"
   },
-  "Kenny Gainwell": {
+  "Chris Rodriguez Jr.": {
+    "ktc": 1422,
+    "action": "Trade Asset",
+    "notes": "Live Consensus Value: 1,422 pts"
+  },
+  "Jayden Higgins": {
+    "ktc": 1387,
+    "action": "Trade Asset",
+    "notes": "Live Consensus Value: 1,387 pts"
+  },
+  "2028 2nd": {
+    "ktc": 1373,
+    "action": "Trade Asset",
+    "notes": "Live Consensus Value: 1,373 pts"
+  },
+  "Ricky Pearsall": {
     "ktc": 1369,
     "action": "Trade Asset",
     "notes": "Live Consensus Value: 1,369 pts"
   },
-  "Woody Marks": {
-    "ktc": 1350,
+  "Deebo Samuel Sr.": {
+    "ktc": 1361,
     "action": "Trade Asset",
-    "notes": "Live Consensus Value: 1,350 pts"
+    "notes": "Live Consensus Value: 1,361 pts"
   },
-  "2028 2nd": {
+  "Ja'Kobi Lane": {
+    "ktc": 1345,
+    "action": "Trade Asset",
+    "notes": "Live Consensus Value: 1,345 pts"
+  },
+  "Aaron Jones Sr.": {
     "ktc": 1344,
     "action": "Trade Asset",
     "notes": "Live Consensus Value: 1,344 pts"
   },
-  "Ricky Pearsall": {
-    "ktc": 1340,
+  "Kenny Gainwell": {
+    "ktc": 1330,
     "action": "Trade Asset",
-    "notes": "Live Consensus Value: 1,340 pts"
+    "notes": "Live Consensus Value: 1,330 pts"
   },
-  "Aaron Jones Sr.": {
-    "ktc": 1335,
+  "Khalil Shakir": {
+    "ktc": 1309,
     "action": "Trade Asset",
-    "notes": "Live Consensus Value: 1,335 pts"
+    "notes": "Live Consensus Value: 1,309 pts"
   },
-  "Ja'Kobi Lane": {
-    "ktc": 1331,
+  "Dylan Sampson": {
+    "ktc": 1307,
     "action": "Trade Asset",
-    "notes": "Live Consensus Value: 1,331 pts"
+    "notes": "Live Consensus Value: 1,307 pts"
   },
-  "Rico Dowdle": {
-    "ktc": 1328,
+  "Wan'Dale Robinson": {
+    "ktc": 1305,
     "action": "Trade Asset",
-    "notes": "Live Consensus Value: 1,328 pts"
+    "notes": "Live Consensus Value: 1,305 pts"
   },
-  "Tank Dell": {
-    "ktc": 1321,
-    "action": "Trade Asset",
-    "notes": "Live Consensus Value: 1,321 pts"
-  },
-  "Jonathon Brooks": {
-    "ktc": 1313,
-    "action": "Trade Asset",
-    "notes": "Live Consensus Value: 1,313 pts"
-  },
-  "Chris Rodriguez Jr.": {
+  "Woody Marks": {
     "ktc": 1304,
     "action": "Trade Asset",
     "notes": "Live Consensus Value: 1,304 pts"
   },
-  "Chig Okonkwo": {
-    "ktc": 1302,
+  "Eli Stowers": {
+    "ktc": 1292,
     "action": "Trade Asset",
-    "notes": "Live Consensus Value: 1,302 pts"
+    "notes": "Live Consensus Value: 1,292 pts"
   },
-  "Dylan Sampson": {
-    "ktc": 1302,
+  "Rico Dowdle": {
+    "ktc": 1291,
     "action": "Trade Asset",
-    "notes": "Live Consensus Value: 1,302 pts"
+    "notes": "Live Consensus Value: 1,291 pts"
   },
-  "Malachi Fields": {
-    "ktc": 1297,
+  "Jonathon Brooks": {
+    "ktc": 1289,
     "action": "Trade Asset",
-    "notes": "Live Consensus Value: 1,297 pts"
+    "notes": "Live Consensus Value: 1,289 pts"
   },
-  "Wan'Dale Robinson": {
-    "ktc": 1297,
-    "action": "Trade Asset",
-    "notes": "Live Consensus Value: 1,297 pts"
-  },
-  "Khalil Shakir": {
+  "Tank Dell": {
     "ktc": 1282,
     "action": "Trade Asset",
     "notes": "Live Consensus Value: 1,282 pts"
   },
-  "Eli Stowers": {
-    "ktc": 1278,
+  "Baker Mayfield": {
+    "ktc": 1270,
     "action": "Trade Asset",
-    "notes": "Live Consensus Value: 1,278 pts"
+    "notes": "Live Consensus Value: 1,270 pts"
   },
-  "Deebo Samuel Sr.": {
-    "ktc": 1266,
+  "Chig Okonkwo": {
+    "ktc": 1269,
     "action": "Trade Asset",
-    "notes": "Live Consensus Value: 1,266 pts"
+    "notes": "Live Consensus Value: 1,269 pts"
   },
   "2027 3rd (Early)": {
-    "ktc": 1256,
+    "ktc": 1264,
     "action": "Trade Asset",
-    "notes": "Live Consensus Value: 1,256 pts"
+    "notes": "Live Consensus Value: 1,264 pts"
   },
   "Brandon Aiyuk": {
-    "ktc": 1254,
+    "ktc": 1261,
     "action": "Trade Asset",
-    "notes": "Live Consensus Value: 1,254 pts"
+    "notes": "Live Consensus Value: 1,261 pts"
+  },
+  "Tre Tucker": {
+    "ktc": 1247,
+    "action": "Trade Asset",
+    "notes": "Live Consensus Value: 1,247 pts"
   },
   "Pat Bryant": {
-    "ktc": 1251,
+    "ktc": 1237,
     "action": "Trade Asset",
-    "notes": "Live Consensus Value: 1,251 pts"
+    "notes": "Live Consensus Value: 1,237 pts"
   },
-  "Pat Freiermuth": {
-    "ktc": 1245,
-    "action": "Trade Asset",
-    "notes": "Live Consensus Value: 1,245 pts"
-  },
-  "Sam Darnold": {
+  "Jordan Mason": {
     "ktc": 1236,
     "action": "Trade Asset",
     "notes": "Live Consensus Value: 1,236 pts"
   },
-  "Chris Bell": {
+  "Seth McGowan": {
     "ktc": 1234,
     "action": "Trade Asset",
     "notes": "Live Consensus Value: 1,234 pts"
   },
-  "Malik Washington": {
-    "ktc": 1233,
+  "Malachi Fields": {
+    "ktc": 1232,
     "action": "Trade Asset",
-    "notes": "Live Consensus Value: 1,233 pts"
+    "notes": "Live Consensus Value: 1,232 pts"
   },
-  "Jordan Mason": {
-    "ktc": 1230,
+  "Xavier Worthy": {
+    "ktc": 1227,
     "action": "Trade Asset",
-    "notes": "Live Consensus Value: 1,230 pts"
+    "notes": "Live Consensus Value: 1,227 pts"
   },
-  "Baker Mayfield": {
-    "ktc": 1229,
+  "Romeo Doubs": {
+    "ktc": 1225,
     "action": "Trade Asset",
-    "notes": "Live Consensus Value: 1,229 pts"
+    "notes": "Live Consensus Value: 1,225 pts"
   },
-  "Tyler Allgeier": {
+  "Pat Freiermuth": {
     "ktc": 1219,
     "action": "Trade Asset",
     "notes": "Live Consensus Value: 1,219 pts"
   },
-  "Romeo Doubs": {
-    "ktc": 1218,
+  "2029 2nd": {
+    "ktc": 1215,
     "action": "Trade Asset",
-    "notes": "Live Consensus Value: 1,218 pts"
+    "notes": "Live Consensus Value: 1,215 pts"
   },
-  "Tre Tucker": {
-    "ktc": 1216,
+  "Chris Bell": {
+    "ktc": 1212,
     "action": "Trade Asset",
-    "notes": "Live Consensus Value: 1,216 pts"
+    "notes": "Live Consensus Value: 1,212 pts"
   },
-  "Seth McGowan": {
+  "Ryan Flournoy": {
+    "ktc": 1212,
+    "action": "Trade Asset",
+    "notes": "Live Consensus Value: 1,212 pts"
+  },
+  "Sam Darnold": {
+    "ktc": 1211,
+    "action": "Trade Asset",
+    "notes": "Live Consensus Value: 1,211 pts"
+  },
+  "Eli Raridon": {
     "ktc": 1210,
     "action": "Trade Asset",
     "notes": "Live Consensus Value: 1,210 pts"
   },
-  "Xavier Worthy": {
+  "Tyler Allgeier": {
     "ktc": 1209,
     "action": "Trade Asset",
     "notes": "Live Consensus Value: 1,209 pts"
   },
-  "Ryan Flournoy": {
+  "Adonai Mitchell": {
     "ktc": 1207,
     "action": "Trade Asset",
     "notes": "Live Consensus Value: 1,207 pts"
   },
-  "2029 2nd": {
-    "ktc": 1204,
+  "Michael Mayer": {
+    "ktc": 1202,
     "action": "Trade Asset",
-    "notes": "Live Consensus Value: 1,204 pts"
+    "notes": "Live Consensus Value: 1,202 pts"
   },
   "Mark Andrews": {
-    "ktc": 1198,
+    "ktc": 1193,
     "action": "Trade Asset",
-    "notes": "Live Consensus Value: 1,198 pts"
+    "notes": "Live Consensus Value: 1,193 pts"
+  },
+  "Malik Washington": {
+    "ktc": 1185,
+    "action": "Trade Asset",
+    "notes": "Live Consensus Value: 1,185 pts"
   },
   "Michael Pittman Jr.": {
-    "ktc": 1181,
+    "ktc": 1173,
     "action": "Trade Asset",
-    "notes": "Live Consensus Value: 1,181 pts"
-  },
-  "Michael Mayer": {
-    "ktc": 1171,
-    "action": "Trade Asset",
-    "notes": "Live Consensus Value: 1,171 pts"
+    "notes": "Live Consensus Value: 1,173 pts"
   },
   "Ted Hurst III": {
-    "ktc": 1163,
+    "ktc": 1170,
     "action": "Trade Asset",
-    "notes": "Live Consensus Value: 1,163 pts"
+    "notes": "Live Consensus Value: 1,170 pts"
   },
-  "Eli Raridon": {
-    "ktc": 1162,
+  "Terry McLaurin": {
+    "ktc": 1146,
     "action": "Trade Asset",
-    "notes": "Live Consensus Value: 1,162 pts"
+    "notes": "Live Consensus Value: 1,146 pts"
   },
-  "Adonai Mitchell": {
-    "ktc": 1153,
+  "Jayden Reed": {
+    "ktc": 1143,
     "action": "Trade Asset",
-    "notes": "Live Consensus Value: 1,153 pts"
+    "notes": "Live Consensus Value: 1,143 pts"
   },
-  "Matthew Stafford": {
-    "ktc": 1148,
+  "Kirk Cousins": {
+    "ktc": 1140,
     "action": "Trade Asset",
-    "notes": "Live Consensus Value: 1,148 pts"
+    "notes": "Live Consensus Value: 1,140 pts"
   },
-  "J.J. McCarthy": {
-    "ktc": 1134,
+  "Jake Ferguson": {
+    "ktc": 1138,
     "action": "Trade Asset",
-    "notes": "Live Consensus Value: 1,134 pts"
+    "notes": "Live Consensus Value: 1,138 pts"
   },
   "Quentin Johnston": {
-    "ktc": 1132,
+    "ktc": 1137,
     "action": "Trade Asset",
-    "notes": "Live Consensus Value: 1,132 pts"
+    "notes": "Live Consensus Value: 1,137 pts"
+  },
+  "Mike Gesicki": {
+    "ktc": 1120,
+    "action": "Trade Asset",
+    "notes": "Live Consensus Value: 1,120 pts"
   },
   "Oronde Gadsden": {
     "ktc": 1119,
     "action": "Trade Asset",
     "notes": "Live Consensus Value: 1,119 pts"
   },
-  "Dallas Goedert": {
+  "2027 3rd (Mid)": {
+    "ktc": 1116,
+    "action": "Trade Asset",
+    "notes": "Live Consensus Value: 1,116 pts"
+  },
+  "Konata Mumpfield": {
     "ktc": 1112,
     "action": "Trade Asset",
     "notes": "Live Consensus Value: 1,112 pts"
   },
-  "Konata Mumpfield": {
-    "ktc": 1111,
+  "Matthew Stafford": {
+    "ktc": 1104,
     "action": "Trade Asset",
-    "notes": "Live Consensus Value: 1,111 pts"
-  },
-  "2027 3rd (Mid)": {
-    "ktc": 1110,
-    "action": "Trade Asset",
-    "notes": "Live Consensus Value: 1,110 pts"
-  },
-  "Jayden Reed": {
-    "ktc": 1106,
-    "action": "Trade Asset",
-    "notes": "Live Consensus Value: 1,106 pts"
-  },
-  "Keon Coleman": {
-    "ktc": 1098,
-    "action": "Trade Asset",
-    "notes": "Live Consensus Value: 1,098 pts"
-  },
-  "Mike Gesicki": {
-    "ktc": 1091,
-    "action": "Trade Asset",
-    "notes": "Live Consensus Value: 1,091 pts"
-  },
-  "Michael Penix Jr.": {
-    "ktc": 1089,
-    "action": "Trade Asset",
-    "notes": "Live Consensus Value: 1,089 pts"
-  },
-  "Terry McLaurin": {
-    "ktc": 1076,
-    "action": "Trade Asset",
-    "notes": "Live Consensus Value: 1,076 pts"
-  },
-  "Kirk Cousins": {
-    "ktc": 1073,
-    "action": "Trade Asset",
-    "notes": "Live Consensus Value: 1,073 pts"
-  },
-  "2027 3rd": {
-    "ktc": 1072,
-    "action": "Trade Asset",
-    "notes": "Live Consensus Value: 1,072 pts"
-  },
-  "Jake Ferguson": {
-    "ktc": 1072,
-    "action": "Trade Asset",
-    "notes": "Live Consensus Value: 1,072 pts"
-  },
-  "Tre' Harris": {
-    "ktc": 1071,
-    "action": "Trade Asset",
-    "notes": "Live Consensus Value: 1,071 pts"
+    "notes": "Live Consensus Value: 1,104 pts"
   },
   "Jack Bech": {
-    "ktc": 1069,
+    "ktc": 1103,
     "action": "Trade Asset",
-    "notes": "Live Consensus Value: 1,069 pts"
-  },
-  "Justice Hill": {
-    "ktc": 1062,
-    "action": "Trade Asset",
-    "notes": "Live Consensus Value: 1,062 pts"
-  },
-  "Chimere Dike": {
-    "ktc": 1049,
-    "action": "Trade Asset",
-    "notes": "Live Consensus Value: 1,049 pts"
-  },
-  "Jaylin Noel": {
-    "ktc": 1034,
-    "action": "Trade Asset",
-    "notes": "Live Consensus Value: 1,034 pts"
+    "notes": "Live Consensus Value: 1,103 pts"
   },
   "Josh Cameron": {
-    "ktc": 1028,
+    "ktc": 1097,
     "action": "Trade Asset",
-    "notes": "Live Consensus Value: 1,028 pts"
+    "notes": "Live Consensus Value: 1,097 pts"
   },
-  "Deshaun Watson": {
-    "ktc": 1026,
+  "J.J. McCarthy": {
+    "ktc": 1095,
     "action": "Trade Asset",
-    "notes": "Live Consensus Value: 1,026 pts"
+    "notes": "Live Consensus Value: 1,095 pts"
   },
-  "Ty Simpson": {
-    "ktc": 1019,
+  "2027 3rd": {
+    "ktc": 1078,
     "action": "Trade Asset",
-    "notes": "Live Consensus Value: 1,019 pts"
+    "notes": "Live Consensus Value: 1,078 pts"
+  },
+  "Tre' Harris": {
+    "ktc": 1063,
+    "action": "Trade Asset",
+    "notes": "Live Consensus Value: 1,063 pts"
+  },
+  "AJ Barner": {
+    "ktc": 1063,
+    "action": "Trade Asset",
+    "notes": "Live Consensus Value: 1,063 pts"
+  },
+  "Michael Penix Jr.": {
+    "ktc": 1060,
+    "action": "Trade Asset",
+    "notes": "Live Consensus Value: 1,060 pts"
+  },
+  "Chimere Dike": {
+    "ktc": 1059,
+    "action": "Trade Asset",
+    "notes": "Live Consensus Value: 1,059 pts"
+  },
+  "Keon Coleman": {
+    "ktc": 1055,
+    "action": "Trade Asset",
+    "notes": "Live Consensus Value: 1,055 pts"
+  },
+  "Justice Hill": {
+    "ktc": 1039,
+    "action": "Trade Asset",
+    "notes": "Live Consensus Value: 1,039 pts"
+  },
+  "Chris Godwin Jr.": {
+    "ktc": 1025,
+    "action": "Trade Asset",
+    "notes": "Live Consensus Value: 1,025 pts"
   },
   "Rachaad White": {
-    "ktc": 1018,
+    "ktc": 1015,
     "action": "Trade Asset",
-    "notes": "Live Consensus Value: 1,018 pts"
+    "notes": "Live Consensus Value: 1,015 pts"
+  },
+  "Deshaun Watson": {
+    "ktc": 1013,
+    "action": "Trade Asset",
+    "notes": "Live Consensus Value: 1,013 pts"
+  },
+  "Ty Simpson": {
+    "ktc": 999,
+    "action": "Trade Asset",
+    "notes": "Live Consensus Value: 999 pts"
   },
   "Cyrus Allen": {
-    "ktc": 1011,
+    "ktc": 996,
     "action": "Trade Asset",
-    "notes": "Live Consensus Value: 1,011 pts"
+    "notes": "Live Consensus Value: 996 pts"
   },
   "2027 3rd (Late)": {
-    "ktc": 992,
+    "ktc": 994,
     "action": "Trade Asset",
-    "notes": "Live Consensus Value: 992 pts"
+    "notes": "Live Consensus Value: 994 pts"
   },
-  "Alvin Kamara": {
-    "ktc": 989,
+  "Hunter Henry": {
+    "ktc": 984,
     "action": "Trade Asset",
-    "notes": "Live Consensus Value: 989 pts"
-  },
-  "DeMario Douglas": {
-    "ktc": 979,
-    "action": "Trade Asset",
-    "notes": "Live Consensus Value: 979 pts"
-  },
-  "Keenan Allen": {
-    "ktc": 966,
-    "action": "Trade Asset",
-    "notes": "Live Consensus Value: 966 pts"
+    "notes": "Live Consensus Value: 984 pts"
   },
   "Devaughn Vele": {
-    "ktc": 962,
+    "ktc": 982,
     "action": "Trade Asset",
-    "notes": "Live Consensus Value: 962 pts"
+    "notes": "Live Consensus Value: 982 pts"
+  },
+  "Alvin Kamara": {
+    "ktc": 980,
+    "action": "Trade Asset",
+    "notes": "Live Consensus Value: 980 pts"
   },
   "2028 3rd": {
+    "ktc": 972,
+    "action": "Trade Asset",
+    "notes": "Live Consensus Value: 972 pts"
+  },
+  "Mason Taylor": {
+    "ktc": 971,
+    "action": "Trade Asset",
+    "notes": "Live Consensus Value: 971 pts"
+  },
+  "Kaleb Johnson": {
+    "ktc": 954,
+    "action": "Trade Asset",
+    "notes": "Live Consensus Value: 954 pts"
+  },
+  "Keenan Allen": {
     "ktc": 951,
     "action": "Trade Asset",
     "notes": "Live Consensus Value: 951 pts"
   },
+  "DeMario Douglas": {
+    "ktc": 936,
+    "action": "Trade Asset",
+    "notes": "Live Consensus Value: 936 pts"
+  },
   "Samaje Perine": {
-    "ktc": 929,
+    "ktc": 933,
     "action": "Trade Asset",
-    "notes": "Live Consensus Value: 929 pts"
+    "notes": "Live Consensus Value: 933 pts"
   },
-  "Nicholas Singleton": {
-    "ktc": 922,
+  "Xavier Hutchinson": {
+    "ktc": 923,
     "action": "Trade Asset",
-    "notes": "Live Consensus Value: 922 pts"
+    "notes": "Live Consensus Value: 923 pts"
   },
-  "Roman Wilson": {
-    "ktc": 922,
+  "Jaylin Noel": {
+    "ktc": 920,
     "action": "Trade Asset",
-    "notes": "Live Consensus Value: 922 pts"
+    "notes": "Live Consensus Value: 920 pts"
   },
-  "Kaleb Johnson": {
-    "ktc": 916,
+  "Anthony Richardson Sr.": {
+    "ktc": 918,
     "action": "Trade Asset",
-    "notes": "Live Consensus Value: 916 pts"
+    "notes": "Live Consensus Value: 918 pts"
   },
-  "AJ Barner": {
-    "ktc": 898,
+  "Elic Ayomanor": {
+    "ktc": 906,
     "action": "Trade Asset",
-    "notes": "Live Consensus Value: 898 pts"
+    "notes": "Live Consensus Value: 906 pts"
+  },
+  "Dallas Goedert": {
+    "ktc": 899,
+    "action": "Trade Asset",
+    "notes": "Live Consensus Value: 899 pts"
   },
   "2027 4th (Early)": {
-    "ktc": 895,
-    "action": "Trade Asset",
-    "notes": "Live Consensus Value: 895 pts"
-  },
-  "Joe Milton": {
-    "ktc": 894,
-    "action": "Trade Asset",
-    "notes": "Live Consensus Value: 894 pts"
-  },
-  "2029 3rd": {
     "ktc": 893,
     "action": "Trade Asset",
     "notes": "Live Consensus Value: 893 pts"
   },
-  "Elic Ayomanor": {
+  "Joe Milton": {
+    "ktc": 891,
+    "action": "Trade Asset",
+    "notes": "Live Consensus Value: 891 pts"
+  },
+  "2029 3rd": {
     "ktc": 889,
     "action": "Trade Asset",
     "notes": "Live Consensus Value: 889 pts"
   },
-  "Xavier Hutchinson": {
-    "ktc": 886,
+  "Gunnar Helm": {
+    "ktc": 876,
     "action": "Trade Asset",
-    "notes": "Live Consensus Value: 886 pts"
-  },
-  "Geno Smith": {
-    "ktc": 861,
-    "action": "Trade Asset",
-    "notes": "Live Consensus Value: 861 pts"
-  },
-  "Courtland Sutton": {
-    "ktc": 853,
-    "action": "Trade Asset",
-    "notes": "Live Consensus Value: 853 pts"
+    "notes": "Live Consensus Value: 876 pts"
   },
   "Darren Waller": {
-    "ktc": 852,
+    "ktc": 850,
     "action": "Trade Asset",
-    "notes": "Live Consensus Value: 852 pts"
+    "notes": "Live Consensus Value: 850 pts"
   },
   "Corey Kiner": {
-    "ktc": 834,
+    "ktc": 846,
     "action": "Trade Asset",
-    "notes": "Live Consensus Value: 834 pts"
+    "notes": "Live Consensus Value: 846 pts"
   },
-  "Anthony Richardson Sr.": {
+  "Roman Wilson": {
+    "ktc": 842,
+    "action": "Trade Asset",
+    "notes": "Live Consensus Value: 842 pts"
+  },
+  "Malik Willis": {
     "ktc": 825,
     "action": "Trade Asset",
     "notes": "Live Consensus Value: 825 pts"
   },
-  "Malik Willis": {
-    "ktc": 823,
-    "action": "Trade Asset",
-    "notes": "Live Consensus Value: 823 pts"
-  },
-  "Hunter Henry": {
-    "ktc": 815,
-    "action": "Trade Asset",
-    "notes": "Live Consensus Value: 815 pts"
-  },
   "2027 4th (Mid)": {
-    "ktc": 814,
+    "ktc": 809,
     "action": "Trade Asset",
-    "notes": "Live Consensus Value: 814 pts"
+    "notes": "Live Consensus Value: 809 pts"
   },
-  "Mac Jones": {
-    "ktc": 807,
+  "Dalton Schultz": {
+    "ktc": 806,
     "action": "Trade Asset",
-    "notes": "Live Consensus Value: 807 pts"
+    "notes": "Live Consensus Value: 806 pts"
   },
   "Juwan Johnson": {
+    "ktc": 803,
+    "action": "Trade Asset",
+    "notes": "Live Consensus Value: 803 pts"
+  },
+  "Geno Smith": {
     "ktc": 799,
     "action": "Trade Asset",
     "notes": "Live Consensus Value: 799 pts"
   },
   "2027 4th": {
-    "ktc": 798,
+    "ktc": 793,
     "action": "Trade Asset",
-    "notes": "Live Consensus Value: 798 pts"
+    "notes": "Live Consensus Value: 793 pts"
   },
-  "Chris Godwin Jr.": {
-    "ktc": 791,
+  "Nicholas Singleton": {
+    "ktc": 785,
     "action": "Trade Asset",
-    "notes": "Live Consensus Value: 791 pts"
+    "notes": "Live Consensus Value: 785 pts"
   },
-  "Gunnar Helm": {
-    "ktc": 780,
+  "Mac Jones": {
+    "ktc": 785,
     "action": "Trade Asset",
-    "notes": "Live Consensus Value: 780 pts"
-  },
-  "Mason Taylor": {
-    "ktc": 768,
-    "action": "Trade Asset",
-    "notes": "Live Consensus Value: 768 pts"
-  },
-  "J.K. Dobbins": {
-    "ktc": 765,
-    "action": "Trade Asset",
-    "notes": "Live Consensus Value: 765 pts"
-  },
-  "Dontayvion Wicks": {
-    "ktc": 763,
-    "action": "Trade Asset",
-    "notes": "Live Consensus Value: 763 pts"
+    "notes": "Live Consensus Value: 785 pts"
   },
   "Jacoby Brissett": {
-    "ktc": 763,
-    "action": "Trade Asset",
-    "notes": "Live Consensus Value: 763 pts"
-  },
-  "2029 4th": {
     "ktc": 758,
     "action": "Trade Asset",
     "notes": "Live Consensus Value: 758 pts"
   },
-  "2027 4th (Late)": {
-    "ktc": 753,
+  "2029 4th": {
+    "ktc": 754,
     "action": "Trade Asset",
-    "notes": "Live Consensus Value: 753 pts"
+    "notes": "Live Consensus Value: 754 pts"
+  },
+  "2027 4th (Late)": {
+    "ktc": 749,
+    "action": "Trade Asset",
+    "notes": "Live Consensus Value: 749 pts"
   },
   "2028 4th": {
-    "ktc": 739,
+    "ktc": 742,
     "action": "Trade Asset",
-    "notes": "Live Consensus Value: 739 pts"
+    "notes": "Live Consensus Value: 742 pts"
   },
-  "Tyjae Spears": {
+  "Travis Hunter": {
+    "ktc": 742,
+    "action": "Trade Asset",
+    "notes": "Live Consensus Value: 742 pts"
+  },
+  "Shedeur Sanders": {
     "ktc": 724,
     "action": "Trade Asset",
     "notes": "Live Consensus Value: 724 pts"
   },
   "Carson Beck": {
-    "ktc": 708,
+    "ktc": 719,
     "action": "Trade Asset",
-    "notes": "Live Consensus Value: 708 pts"
+    "notes": "Live Consensus Value: 719 pts"
   },
-  "Travis Hunter": {
-    "ktc": 708,
+  "Chris Brazzell II": {
+    "ktc": 693,
     "action": "Trade Asset",
-    "notes": "Live Consensus Value: 708 pts"
+    "notes": "Live Consensus Value: 693 pts"
   },
-  "Adam Randall": {
-    "ktc": 702,
+  "Dontayvion Wicks": {
+    "ktc": 691,
     "action": "Trade Asset",
-    "notes": "Live Consensus Value: 702 pts"
+    "notes": "Live Consensus Value: 691 pts"
   },
-  "Dalton Schultz": {
-    "ktc": 697,
+  "J.K. Dobbins": {
+    "ktc": 689,
     "action": "Trade Asset",
-    "notes": "Live Consensus Value: 697 pts"
+    "notes": "Live Consensus Value: 689 pts"
   },
-  "Keaton Mitchell": {
-    "ktc": 685,
+  "Courtland Sutton": {
+    "ktc": 679,
     "action": "Trade Asset",
-    "notes": "Live Consensus Value: 685 pts"
+    "notes": "Live Consensus Value: 679 pts"
   },
-  "Daniel Jones": {
-    "ktc": 681,
+  "Tyjae Spears": {
+    "ktc": 658,
     "action": "Trade Asset",
-    "notes": "Live Consensus Value: 681 pts"
-  },
-  "Brian Robinson Jr.": {
-    "ktc": 675,
-    "action": "Trade Asset",
-    "notes": "Live Consensus Value: 675 pts"
+    "notes": "Live Consensus Value: 658 pts"
   },
   "Kayshon Boutte": {
-    "ktc": 665,
+    "ktc": 652,
     "action": "Trade Asset",
-    "notes": "Live Consensus Value: 665 pts"
+    "notes": "Live Consensus Value: 652 pts"
   },
-  "Isaac TeSlaa": {
-    "ktc": 663,
-    "action": "Trade Asset",
-    "notes": "Live Consensus Value: 663 pts"
-  },
-  "Kyler Murray": {
+  "Jalen McMillan": {
     "ktc": 644,
     "action": "Trade Asset",
     "notes": "Live Consensus Value: 644 pts"
   },
-  "Chris Brazzell II": {
-    "ktc": 631,
+  "Isaac TeSlaa": {
+    "ktc": 632,
     "action": "Trade Asset",
-    "notes": "Live Consensus Value: 631 pts"
-  },
-  "Tank Bigsby": {
-    "ktc": 619,
-    "action": "Trade Asset",
-    "notes": "Live Consensus Value: 619 pts"
+    "notes": "Live Consensus Value: 632 pts"
   },
   "Drew Allar": {
-    "ktc": 611,
+    "ktc": 627,
     "action": "Trade Asset",
-    "notes": "Live Consensus Value: 611 pts"
+    "notes": "Live Consensus Value: 627 pts"
   },
-  "Zavion Thomas": {
-    "ktc": 600,
+  "Brian Robinson Jr.": {
+    "ktc": 612,
     "action": "Trade Asset",
-    "notes": "Live Consensus Value: 600 pts"
+    "notes": "Live Consensus Value: 612 pts"
   },
-  "Rashod Bateman": {
-    "ktc": 597,
+  "Adam Randall": {
+    "ktc": 601,
     "action": "Trade Asset",
-    "notes": "Live Consensus Value: 597 pts"
-  },
-  "Jalen McMillan": {
-    "ktc": 595,
-    "action": "Trade Asset",
-    "notes": "Live Consensus Value: 595 pts"
+    "notes": "Live Consensus Value: 601 pts"
   },
   "Kimani Vidal": {
+    "ktc": 599,
+    "action": "Trade Asset",
+    "notes": "Live Consensus Value: 599 pts"
+  },
+  "Rashod Bateman": {
     "ktc": 591,
     "action": "Trade Asset",
     "notes": "Live Consensus Value: 591 pts"
   },
-  "Shedeur Sanders": {
-    "ktc": 588,
+  "Kyler Murray": {
+    "ktc": 590,
     "action": "Trade Asset",
-    "notes": "Live Consensus Value: 588 pts"
+    "notes": "Live Consensus Value: 590 pts"
   },
-  "Aaron Rodgers": {
-    "ktc": 569,
+  "Sam Roush": {
+    "ktc": 573,
     "action": "Trade Asset",
-    "notes": "Live Consensus Value: 569 pts"
+    "notes": "Live Consensus Value: 573 pts"
   },
-  "Mason Rudolph": {
+  "Daniel Jones": {
+    "ktc": 559,
+    "action": "Trade Asset",
+    "notes": "Live Consensus Value: 559 pts"
+  },
+  "MarShawn Lloyd": {
     "ktc": 558,
     "action": "Trade Asset",
     "notes": "Live Consensus Value: 558 pts"
   },
-  "Sam Roush": {
-    "ktc": 557,
+  "Mason Rudolph": {
+    "ktc": 547,
     "action": "Trade Asset",
-    "notes": "Live Consensus Value: 557 pts"
+    "notes": "Live Consensus Value: 547 pts"
   },
-  "Sione Vaki": {
-    "ktc": 535,
+  "Greg Dulcich": {
+    "ktc": 545,
     "action": "Trade Asset",
-    "notes": "Live Consensus Value: 535 pts"
+    "notes": "Live Consensus Value: 545 pts"
   },
-  "Rashid Shaheed": {
-    "ktc": 534,
+  "Jerry Jeudy": {
+    "ktc": 540,
     "action": "Trade Asset",
-    "notes": "Live Consensus Value: 534 pts"
+    "notes": "Live Consensus Value: 540 pts"
   },
-  "MarShawn Lloyd": {
-    "ktc": 522,
+  "Zavion Thomas": {
+    "ktc": 537,
     "action": "Trade Asset",
-    "notes": "Live Consensus Value: 522 pts"
+    "notes": "Live Consensus Value: 537 pts"
   },
-  "Zachariah Branch": {
+  "Keaton Mitchell": {
+    "ktc": 526,
+    "action": "Trade Asset",
+    "notes": "Live Consensus Value: 526 pts"
+  },
+  "Aaron Rodgers": {
+    "ktc": 521,
+    "action": "Trade Asset",
+    "notes": "Live Consensus Value: 521 pts"
+  },
+  "Tommy DeVito": {
     "ktc": 512,
     "action": "Trade Asset",
     "notes": "Live Consensus Value: 512 pts"
   },
-  "Kyle McCord": {
-    "ktc": 501,
+  "Tank Bigsby": {
+    "ktc": 512,
     "action": "Trade Asset",
-    "notes": "Live Consensus Value: 501 pts"
-  },
-  "Zonovan Knight": {
-    "ktc": 498,
-    "action": "Trade Asset",
-    "notes": "Live Consensus Value: 498 pts"
+    "notes": "Live Consensus Value: 512 pts"
   },
   "Tyrone Tracy Jr.": {
-    "ktc": 483,
+    "ktc": 495,
     "action": "Trade Asset",
-    "notes": "Live Consensus Value: 483 pts"
+    "notes": "Live Consensus Value: 495 pts"
   },
-  "Tommy DeVito": {
-    "ktc": 478,
+  "Zachariah Branch": {
+    "ktc": 487,
     "action": "Trade Asset",
-    "notes": "Live Consensus Value: 478 pts"
+    "notes": "Live Consensus Value: 487 pts"
   },
-  "Evan Engram": {
-    "ktc": 478,
+  "Sione Vaki": {
+    "ktc": 486,
     "action": "Trade Asset",
-    "notes": "Live Consensus Value: 478 pts"
+    "notes": "Live Consensus Value: 486 pts"
   },
-  "Tory Horton": {
-    "ktc": 463,
+  "Kyle McCord": {
+    "ktc": 481,
     "action": "Trade Asset",
-    "notes": "Live Consensus Value: 463 pts"
+    "notes": "Live Consensus Value: 481 pts"
   },
-  "Greg Dulcich": {
-    "ktc": 446,
+  "Zonovan Knight": {
+    "ktc": 479,
     "action": "Trade Asset",
-    "notes": "Live Consensus Value: 446 pts"
-  },
-  "Oscar Delp": {
-    "ktc": 444,
-    "action": "Trade Asset",
-    "notes": "Live Consensus Value: 444 pts"
-  },
-  "Treylon Burks": {
-    "ktc": 441,
-    "action": "Trade Asset",
-    "notes": "Live Consensus Value: 441 pts"
-  },
-  "Tyler Higbee": {
-    "ktc": 424,
-    "action": "Trade Asset",
-    "notes": "Live Consensus Value: 424 pts"
+    "notes": "Live Consensus Value: 479 pts"
   },
   "DJ Uiagalelei": {
-    "ktc": 418,
+    "ktc": 477,
     "action": "Trade Asset",
-    "notes": "Live Consensus Value: 418 pts"
+    "notes": "Live Consensus Value: 477 pts"
   },
-  "Tyreek Hill": {
-    "ktc": 417,
+  "Rashid Shaheed": {
+    "ktc": 474,
     "action": "Trade Asset",
-    "notes": "Live Consensus Value: 417 pts"
+    "notes": "Live Consensus Value: 474 pts"
   },
   "Cade Otton": {
-    "ktc": 416,
+    "ktc": 472,
     "action": "Trade Asset",
-    "notes": "Live Consensus Value: 416 pts"
-  },
-  "Darnell Washington": {
-    "ktc": 402,
-    "action": "Trade Asset",
-    "notes": "Live Consensus Value: 402 pts"
-  },
-  "Jalon Daniels": {
-    "ktc": 398,
-    "action": "Trade Asset",
-    "notes": "Live Consensus Value: 398 pts"
+    "notes": "Live Consensus Value: 472 pts"
   },
   "Cooper Kupp": {
-    "ktc": 394,
+    "ktc": 466,
     "action": "Trade Asset",
-    "notes": "Live Consensus Value: 394 pts"
+    "notes": "Live Consensus Value: 466 pts"
   },
-  "Tez Johnson": {
+  "Treylon Burks": {
+    "ktc": 455,
+    "action": "Trade Asset",
+    "notes": "Live Consensus Value: 455 pts"
+  },
+  "Dohnte Meyers": {
+    "ktc": 454,
+    "action": "Trade Asset",
+    "notes": "Live Consensus Value: 454 pts"
+  },
+  "Drew Lock": {
+    "ktc": 451,
+    "action": "Trade Asset",
+    "notes": "Live Consensus Value: 451 pts"
+  },
+  "Tyler Higbee": {
+    "ktc": 438,
+    "action": "Trade Asset",
+    "notes": "Live Consensus Value: 438 pts"
+  },
+  "Mack Hollins": {
+    "ktc": 425,
+    "action": "Trade Asset",
+    "notes": "Live Consensus Value: 425 pts"
+  },
+  "Tory Horton": {
+    "ktc": 423,
+    "action": "Trade Asset",
+    "notes": "Live Consensus Value: 423 pts"
+  },
+  "Oscar Delp": {
+    "ktc": 396,
+    "action": "Trade Asset",
+    "notes": "Live Consensus Value: 396 pts"
+  },
+  "Darnell Washington": {
+    "ktc": 390,
+    "action": "Trade Asset",
+    "notes": "Live Consensus Value: 390 pts"
+  },
+  "Austin Ekeler": {
+    "ktc": 389,
+    "action": "Trade Asset",
+    "notes": "Live Consensus Value: 389 pts"
+  },
+  "Evan Engram": {
     "ktc": 388,
     "action": "Trade Asset",
     "notes": "Live Consensus Value: 388 pts"
   },
   "Josh Johnson": {
-    "ktc": 385,
+    "ktc": 371,
     "action": "Trade Asset",
-    "notes": "Live Consensus Value: 385 pts"
+    "notes": "Live Consensus Value: 371 pts"
   },
-  "Austin Ekeler": {
-    "ktc": 379,
+  "Jalon Daniels": {
+    "ktc": 361,
     "action": "Trade Asset",
-    "notes": "Live Consensus Value: 379 pts"
-  },
-  "Jerry Jeudy": {
-    "ktc": 376,
-    "action": "Trade Asset",
-    "notes": "Live Consensus Value: 376 pts"
-  },
-  "Will Shipley": {
-    "ktc": 375,
-    "action": "Trade Asset",
-    "notes": "Live Consensus Value: 375 pts"
-  },
-  "Drew Lock": {
-    "ktc": 374,
-    "action": "Trade Asset",
-    "notes": "Live Consensus Value: 374 pts"
-  },
-  "Max Klare": {
-    "ktc": 363,
-    "action": "Trade Asset",
-    "notes": "Live Consensus Value: 363 pts"
-  },
-  "Jordan Watkins": {
-    "ktc": 362,
-    "action": "Trade Asset",
-    "notes": "Live Consensus Value: 362 pts"
-  },
-  "Elijah Sarratt": {
-    "ktc": 346,
-    "action": "Trade Asset",
-    "notes": "Live Consensus Value: 346 pts"
-  },
-  "Colby Parkinson": {
-    "ktc": 330,
-    "action": "Trade Asset",
-    "notes": "Live Consensus Value: 330 pts"
-  },
-  "Harrison Wallace III": {
-    "ktc": 328,
-    "action": "Trade Asset",
-    "notes": "Live Consensus Value: 328 pts"
+    "notes": "Live Consensus Value: 361 pts"
   },
   "Audric Estime": {
-    "ktc": 328,
+    "ktc": 357,
     "action": "Trade Asset",
-    "notes": "Live Consensus Value: 328 pts"
+    "notes": "Live Consensus Value: 357 pts"
   },
-  "Demond Claiborne": {
-    "ktc": 327,
+  "Tez Johnson": {
+    "ktc": 351,
     "action": "Trade Asset",
-    "notes": "Live Consensus Value: 327 pts"
+    "notes": "Live Consensus Value: 351 pts"
   },
-  "Mack Hollins": {
-    "ktc": 324,
+  "Colby Parkinson": {
+    "ktc": 334,
     "action": "Trade Asset",
-    "notes": "Live Consensus Value: 324 pts"
+    "notes": "Live Consensus Value: 334 pts"
+  },
+  "Elijah Sarratt": {
+    "ktc": 333,
+    "action": "Trade Asset",
+    "notes": "Live Consensus Value: 333 pts"
+  },
+  "Savion Williams": {
+    "ktc": 319,
+    "action": "Trade Asset",
+    "notes": "Live Consensus Value: 319 pts"
+  },
+  "Will Shipley": {
+    "ktc": 319,
+    "action": "Trade Asset",
+    "notes": "Live Consensus Value: 319 pts"
+  },
+  "Skyler Bell": {
+    "ktc": 317,
+    "action": "Trade Asset",
+    "notes": "Live Consensus Value: 317 pts"
+  },
+  "Reggie Virgil": {
+    "ktc": 314,
+    "action": "Trade Asset",
+    "notes": "Live Consensus Value: 314 pts"
+  },
+  "Harrison Wallace III": {
+    "ktc": 305,
+    "action": "Trade Asset",
+    "notes": "Live Consensus Value: 305 pts"
   },
   "Kyle Williams": {
-    "ktc": 301,
-    "action": "Trade Asset",
-    "notes": "Live Consensus Value: 301 pts"
-  },
-  "Jaylen Wright": {
     "ktc": 296,
     "action": "Trade Asset",
     "notes": "Live Consensus Value: 296 pts"
   },
-  "Savion Williams": {
-    "ktc": 294,
+  "Cade Klubnik": {
+    "ktc": 293,
     "action": "Trade Asset",
-    "notes": "Live Consensus Value: 294 pts"
+    "notes": "Live Consensus Value: 293 pts"
   },
-  "Dohnte Meyers": {
+  "Tyreek Hill": {
     "ktc": 291,
     "action": "Trade Asset",
     "notes": "Live Consensus Value: 291 pts"
   },
-  "Kevin Coleman Jr.": {
+  "Max Klare": {
     "ktc": 290,
     "action": "Trade Asset",
     "notes": "Live Consensus Value: 290 pts"
   },
+  "Kevin Coleman Jr.": {
+    "ktc": 286,
+    "action": "Trade Asset",
+    "notes": "Live Consensus Value: 286 pts"
+  },
+  "Brevyn Spann-Ford": {
+    "ktc": 281,
+    "action": "Trade Asset",
+    "notes": "Live Consensus Value: 281 pts"
+  },
   "Darius Cooper": {
-    "ktc": 284,
+    "ktc": 268,
     "action": "Trade Asset",
-    "notes": "Live Consensus Value: 284 pts"
+    "notes": "Live Consensus Value: 268 pts"
   },
-  "Cade Klubnik": {
-    "ktc": 284,
+  "Jordan Watkins": {
+    "ktc": 267,
     "action": "Trade Asset",
-    "notes": "Live Consensus Value: 284 pts"
+    "notes": "Live Consensus Value: 267 pts"
   },
-  "Skyler Bell": {
-    "ktc": 283,
+  "Jaylen Wright": {
+    "ktc": 267,
     "action": "Trade Asset",
-    "notes": "Live Consensus Value: 283 pts"
+    "notes": "Live Consensus Value: 267 pts"
+  },
+  "Bryce Lance": {
+    "ktc": 263,
+    "action": "Trade Asset",
+    "notes": "Live Consensus Value: 263 pts"
   },
   "Myles Price": {
-    "ktc": 269,
+    "ktc": 260,
     "action": "Trade Asset",
-    "notes": "Live Consensus Value: 269 pts"
+    "notes": "Live Consensus Value: 260 pts"
   },
-  "CJ Daniels": {
+  "Troy Franklin": {
     "ktc": 256,
     "action": "Trade Asset",
     "notes": "Live Consensus Value: 256 pts"
   },
-  "Marlin Klein": {
+  "Emanuel Wilson": {
+    "ktc": 252,
+    "action": "Trade Asset",
+    "notes": "Live Consensus Value: 252 pts"
+  },
+  "Kaytron Allen": {
     "ktc": 251,
     "action": "Trade Asset",
     "notes": "Live Consensus Value: 251 pts"
   },
-  "Isiah Pacheco": {
-    "ktc": 250,
-    "action": "Trade Asset",
-    "notes": "Live Consensus Value: 250 pts"
-  },
-  "Kaytron Allen": {
-    "ktc": 246,
-    "action": "Trade Asset",
-    "notes": "Live Consensus Value: 246 pts"
-  },
-  "Kendre Miller": {
+  "Trey Benson": {
     "ktc": 244,
     "action": "Trade Asset",
     "notes": "Live Consensus Value: 244 pts"
   },
-  "Deion Burks": {
-    "ktc": 241,
+  "Jalen Nailor": {
+    "ktc": 240,
     "action": "Trade Asset",
-    "notes": "Live Consensus Value: 241 pts"
+    "notes": "Live Consensus Value: 240 pts"
   },
-  "Efton Chism III": {
-    "ktc": 238,
+  "CJ Daniels": {
+    "ktc": 237,
     "action": "Trade Asset",
-    "notes": "Live Consensus Value: 238 pts"
+    "notes": "Live Consensus Value: 237 pts"
   },
-  "Brevyn Spann-Ford": {
-    "ktc": 232,
+  "Isiah Pacheco": {
+    "ktc": 235,
     "action": "Trade Asset",
-    "notes": "Live Consensus Value: 232 pts"
+    "notes": "Live Consensus Value: 235 pts"
   },
-  "Trey Benson": {
+  "Marlin Klein": {
+    "ktc": 234,
+    "action": "Trade Asset",
+    "notes": "Live Consensus Value: 234 pts"
+  },
+  "Ray Davis": {
+    "ktc": 227,
+    "action": "Trade Asset",
+    "notes": "Live Consensus Value: 227 pts"
+  },
+  "Kendre Miller": {
+    "ktc": 227,
+    "action": "Trade Asset",
+    "notes": "Live Consensus Value: 227 pts"
+  },
+  "Demond Claiborne": {
+    "ktc": 225,
+    "action": "Trade Asset",
+    "notes": "Live Consensus Value: 225 pts"
+  },
+  "David Njoku": {
     "ktc": 224,
     "action": "Trade Asset",
     "notes": "Live Consensus Value: 224 pts"
   },
-  "Matt Hibner": {
-    "ktc": 223,
+  "Xavier Legette": {
+    "ktc": 222,
     "action": "Trade Asset",
-    "notes": "Live Consensus Value: 223 pts"
+    "notes": "Live Consensus Value: 222 pts"
+  },
+  "Jahan Dotson": {
+    "ktc": 216,
+    "action": "Trade Asset",
+    "notes": "Live Consensus Value: 216 pts"
   },
   "DJ Giddens": {
-    "ktc": 223,
+    "ktc": 216,
     "action": "Trade Asset",
-    "notes": "Live Consensus Value: 223 pts"
+    "notes": "Live Consensus Value: 216 pts"
   },
-  "Elijah Arroyo": {
-    "ktc": 220,
+  "James Conner": {
+    "ktc": 214,
     "action": "Trade Asset",
-    "notes": "Live Consensus Value: 220 pts"
-  },
-  "Bryce Lance": {
-    "ktc": 218,
-    "action": "Trade Asset",
-    "notes": "Live Consensus Value: 218 pts"
-  },
-  "Raheim Sanders": {
-    "ktc": 218,
-    "action": "Trade Asset",
-    "notes": "Live Consensus Value: 218 pts"
-  },
-  "Troy Franklin": {
-    "ktc": 217,
-    "action": "Trade Asset",
-    "notes": "Live Consensus Value: 217 pts"
+    "notes": "Live Consensus Value: 214 pts"
   },
   "Tai Felton": {
-    "ktc": 211,
+    "ktc": 213,
     "action": "Trade Asset",
-    "notes": "Live Consensus Value: 211 pts"
+    "notes": "Live Consensus Value: 213 pts"
   },
-  "Ray Davis": {
-    "ktc": 211,
+  "Matt Hibner": {
+    "ktc": 210,
     "action": "Trade Asset",
-    "notes": "Live Consensus Value: 211 pts"
+    "notes": "Live Consensus Value: 210 pts"
   },
-  "David Njoku": {
-    "ktc": 209,
+  "Nate Boerkircher": {
+    "ktc": 207,
     "action": "Trade Asset",
-    "notes": "Live Consensus Value: 209 pts"
+    "notes": "Live Consensus Value: 207 pts"
   },
-  "Tutu Atwell": {
+  "Tyquan Thornton": {
     "ktc": 204,
     "action": "Trade Asset",
     "notes": "Live Consensus Value: 204 pts"
   },
-  "Jalen Milroe": {
-    "ktc": 198,
+  "Elijah Arroyo": {
+    "ktc": 203,
     "action": "Trade Asset",
-    "notes": "Live Consensus Value: 198 pts"
-  },
-  "Kalif Raymond": {
-    "ktc": 196,
-    "action": "Trade Asset",
-    "notes": "Live Consensus Value: 196 pts"
-  },
-  "Nate Boerkircher": {
-    "ktc": 192,
-    "action": "Trade Asset",
-    "notes": "Live Consensus Value: 192 pts"
-  },
-  "Tua Tagovailoa": {
-    "ktc": 191,
-    "action": "Trade Asset",
-    "notes": "Live Consensus Value: 191 pts"
+    "notes": "Live Consensus Value: 203 pts"
   },
   "Justin Fields": {
-    "ktc": 190,
+    "ktc": 201,
     "action": "Trade Asset",
-    "notes": "Live Consensus Value: 190 pts"
+    "notes": "Live Consensus Value: 201 pts"
   },
   "Devin Singletary": {
+    "ktc": 199,
+    "action": "Trade Asset",
+    "notes": "Live Consensus Value: 199 pts"
+  },
+  "Sean Tucker": {
+    "ktc": 194,
+    "action": "Trade Asset",
+    "notes": "Live Consensus Value: 194 pts"
+  },
+  "Kalif Raymond": {
+    "ktc": 188,
+    "action": "Trade Asset",
+    "notes": "Live Consensus Value: 188 pts"
+  },
+  "Efton Chism III": {
+    "ktc": 187,
+    "action": "Trade Asset",
+    "notes": "Live Consensus Value: 187 pts"
+  },
+  "Jauan Jennings": {
     "ktc": 185,
     "action": "Trade Asset",
     "notes": "Live Consensus Value: 185 pts"
   },
-  "Josh Cuevas": {
+  "Tommy Tremble": {
     "ktc": 183,
     "action": "Trade Asset",
     "notes": "Live Consensus Value: 183 pts"
   },
-  "Trevor Etienne": {
-    "ktc": 182,
+  "Raheim Sanders": {
+    "ktc": 180,
     "action": "Trade Asset",
-    "notes": "Live Consensus Value: 182 pts"
-  },
-  "Emanuel Wilson": {
-    "ktc": 181,
-    "action": "Trade Asset",
-    "notes": "Live Consensus Value: 181 pts"
+    "notes": "Live Consensus Value: 180 pts"
   },
   "Cole Kmet": {
-    "ktc": 175,
+    "ktc": 174,
     "action": "Trade Asset",
-    "notes": "Live Consensus Value: 175 pts"
+    "notes": "Live Consensus Value: 174 pts"
   },
-  "Jahan Dotson": {
+  "CJ Donaldson": {
     "ktc": 173,
     "action": "Trade Asset",
     "notes": "Live Consensus Value: 173 pts"
   },
-  "Tommy Tremble": {
-    "ktc": 168,
+  "Tutu Atwell": {
+    "ktc": 171,
     "action": "Trade Asset",
-    "notes": "Live Consensus Value: 168 pts"
+    "notes": "Live Consensus Value: 171 pts"
   },
-  "Jauan Jennings": {
-    "ktc": 164,
+  "Trevor Etienne": {
+    "ktc": 163,
     "action": "Trade Asset",
-    "notes": "Live Consensus Value: 164 pts"
+    "notes": "Live Consensus Value: 163 pts"
   },
-  "Gavin Bartholomew": {
+  "Calvin Ridley": {
+    "ktc": 162,
+    "action": "Trade Asset",
+    "notes": "Live Consensus Value: 162 pts"
+  },
+  "Deion Burks": {
+    "ktc": 160,
+    "action": "Trade Asset",
+    "notes": "Live Consensus Value: 160 pts"
+  },
+  "Jameis Winston": {
+    "ktc": 160,
+    "action": "Trade Asset",
+    "notes": "Live Consensus Value: 160 pts"
+  },
+  "Ty Johnson": {
+    "ktc": 158,
+    "action": "Trade Asset",
+    "notes": "Live Consensus Value: 158 pts"
+  },
+  "LeQuint Allen Jr.": {
     "ktc": 157,
     "action": "Trade Asset",
     "notes": "Live Consensus Value: 157 pts"
   },
-  "Ty Johnson": {
-    "ktc": 155,
+  "Tua Tagovailoa": {
+    "ktc": 157,
     "action": "Trade Asset",
-    "notes": "Live Consensus Value: 155 pts"
+    "notes": "Live Consensus Value: 157 pts"
   },
-  "Marcus Mariota": {
-    "ktc": 151,
+  "KaVontae Turpin": {
+    "ktc": 150,
     "action": "Trade Asset",
-    "notes": "Live Consensus Value: 151 pts"
+    "notes": "Live Consensus Value: 150 pts"
   },
-  "Will Howard": {
+  "Barion Brown": {
     "ktc": 147,
     "action": "Trade Asset",
     "notes": "Live Consensus Value: 147 pts"
   },
-  "Tyquan Thornton": {
-    "ktc": 146,
-    "action": "Trade Asset",
-    "notes": "Live Consensus Value: 146 pts"
-  },
-  "LeQuint Allen Jr.": {
-    "ktc": 146,
-    "action": "Trade Asset",
-    "notes": "Live Consensus Value: 146 pts"
-  },
-  "Isaiah Bond": {
-    "ktc": 144,
-    "action": "Trade Asset",
-    "notes": "Live Consensus Value: 144 pts"
-  },
-  "Xavier Legette": {
+  "Laquon Treadwell": {
     "ktc": 142,
     "action": "Trade Asset",
     "notes": "Live Consensus Value: 142 pts"
   },
-  "Calvin Ridley": {
-    "ktc": 138,
+  "Josh Cuevas": {
+    "ktc": 142,
     "action": "Trade Asset",
-    "notes": "Live Consensus Value: 138 pts"
+    "notes": "Live Consensus Value: 142 pts"
   },
-  "Jameis Winston": {
-    "ktc": 137,
+  "Isaiah Davis": {
+    "ktc": 140,
     "action": "Trade Asset",
-    "notes": "Live Consensus Value: 137 pts"
+    "notes": "Live Consensus Value: 140 pts"
   },
-  "Jordan James": {
-    "ktc": 134,
+  "Jack Endries": {
+    "ktc": 132,
     "action": "Trade Asset",
-    "notes": "Live Consensus Value: 134 pts"
+    "notes": "Live Consensus Value: 132 pts"
   },
-  "Barion Brown": {
-    "ktc": 130,
+  "Jalen Milroe": {
+    "ktc": 131,
     "action": "Trade Asset",
-    "notes": "Live Consensus Value: 130 pts"
+    "notes": "Live Consensus Value: 131 pts"
   },
-  "Brenen Thompson": {
-    "ktc": 128,
+  "Noah Gray": {
+    "ktc": 129,
     "action": "Trade Asset",
-    "notes": "Live Consensus Value: 128 pts"
+    "notes": "Live Consensus Value: 129 pts"
   },
-  "Tyson Bagent": {
-    "ktc": 128,
+  "Gavin Bartholomew": {
+    "ktc": 127,
     "action": "Trade Asset",
-    "notes": "Live Consensus Value: 128 pts"
+    "notes": "Live Consensus Value: 127 pts"
   },
-  "Malik Benson": {
+  "Joe Flacco": {
     "ktc": 125,
     "action": "Trade Asset",
     "notes": "Live Consensus Value: 125 pts"
   },
-  "Jack Endries": {
+  "Tyson Bagent": {
+    "ktc": 124,
+    "action": "Trade Asset",
+    "notes": "Live Consensus Value: 124 pts"
+  },
+  "Marcus Mariota": {
+    "ktc": 123,
+    "action": "Trade Asset",
+    "notes": "Live Consensus Value: 123 pts"
+  },
+  "Theo Johnson": {
+    "ktc": 122,
+    "action": "Trade Asset",
+    "notes": "Live Consensus Value: 122 pts"
+  },
+  "Brenen Thompson": {
+    "ktc": 121,
+    "action": "Trade Asset",
+    "notes": "Live Consensus Value: 121 pts"
+  },
+  "Dont'e Thornton Jr.": {
+    "ktc": 120,
+    "action": "Trade Asset",
+    "notes": "Live Consensus Value: 120 pts"
+  },
+  "Colbie Young": {
+    "ktc": 118,
+    "action": "Trade Asset",
+    "notes": "Live Consensus Value: 118 pts"
+  },
+  "Will Howard": {
+    "ktc": 118,
+    "action": "Trade Asset",
+    "notes": "Live Consensus Value: 118 pts"
+  },
+  "Tyler Huntley": {
     "ktc": 117,
     "action": "Trade Asset",
     "notes": "Live Consensus Value: 117 pts"
   },
-  "Jalen Royals": {
-    "ktc": 111,
+  "Jake Tonges": {
+    "ktc": 116,
     "action": "Trade Asset",
-    "notes": "Live Consensus Value: 111 pts"
+    "notes": "Live Consensus Value: 116 pts"
   },
-  "Jaydn Ott": {
+  "Jordan James": {
     "ktc": 108,
     "action": "Trade Asset",
     "notes": "Live Consensus Value: 108 pts"
   },
-  "CJ Donaldson": {
-    "ktc": 106,
+  "Dameon Pierce": {
+    "ktc": 104,
     "action": "Trade Asset",
-    "notes": "Live Consensus Value: 106 pts"
+    "notes": "Live Consensus Value: 104 pts"
   },
-  "Sean Tucker": {
-    "ktc": 105,
+  "Tanner McKee": {
+    "ktc": 104,
     "action": "Trade Asset",
-    "notes": "Live Consensus Value: 105 pts"
+    "notes": "Live Consensus Value: 104 pts"
   },
-  "Christian Kirk": {
-    "ktc": 103,
-    "action": "Trade Asset",
-    "notes": "Live Consensus Value: 103 pts"
-  },
-  "Reggie Virgil": {
-    "ktc": 101,
-    "action": "Trade Asset",
-    "notes": "Live Consensus Value: 101 pts"
-  },
-  "Theo Johnson": {
+  "Andrei Iosivas": {
     "ktc": 99,
     "action": "Trade Asset",
     "notes": "Live Consensus Value: 99 pts"
   },
-  "Charlie Kolar": {
-    "ktc": 95,
+  "Ben Sinnott": {
+    "ktc": 97,
     "action": "Trade Asset",
-    "notes": "Live Consensus Value: 95 pts"
+    "notes": "Live Consensus Value: 97 pts"
   },
-  "Noah Gray": {
-    "ktc": 95,
+  "Malik Benson": {
+    "ktc": 94,
     "action": "Trade Asset",
-    "notes": "Live Consensus Value: 95 pts"
+    "notes": "Live Consensus Value: 94 pts"
   },
-  "Dont'e Thornton Jr.": {
-    "ktc": 95,
+  "Roschon Johnson": {
+    "ktc": 91,
     "action": "Trade Asset",
-    "notes": "Live Consensus Value: 95 pts"
+    "notes": "Live Consensus Value: 91 pts"
   },
-  "Laquon Treadwell": {
-    "ktc": 93,
+  "Jaylin Lane": {
+    "ktc": 91,
     "action": "Trade Asset",
-    "notes": "Live Consensus Value: 93 pts"
+    "notes": "Live Consensus Value: 91 pts"
   },
-  "Tanner McKee": {
-    "ktc": 92,
-    "action": "Trade Asset",
-    "notes": "Live Consensus Value: 92 pts"
-  },
-  "Dawson Knox": {
-    "ktc": 92,
-    "action": "Trade Asset",
-    "notes": "Live Consensus Value: 92 pts"
-  },
-  "Luke Musgrave": {
+  "Spencer Rattler": {
     "ktc": 88,
     "action": "Trade Asset",
     "notes": "Live Consensus Value: 88 pts"
   },
   "Demarcus Robinson": {
-    "ktc": 87,
+    "ktc": 86,
     "action": "Trade Asset",
-    "notes": "Live Consensus Value: 87 pts"
+    "notes": "Live Consensus Value: 86 pts"
   },
-  "Isaiah Davis": {
+  "Riley Leonard": {
+    "ktc": 86,
+    "action": "Trade Asset",
+    "notes": "Live Consensus Value: 86 pts"
+  },
+  "Quinn Ewers": {
+    "ktc": 84,
+    "action": "Trade Asset",
+    "notes": "Live Consensus Value: 84 pts"
+  },
+  "Charlie Kolar": {
     "ktc": 83,
     "action": "Trade Asset",
     "notes": "Live Consensus Value: 83 pts"
   },
-  "Kendrick Bourne": {
-    "ktc": 78,
+  "Najee Harris": {
+    "ktc": 83,
     "action": "Trade Asset",
-    "notes": "Live Consensus Value: 78 pts"
+    "notes": "Live Consensus Value: 83 pts"
   },
-  "Tyler Huntley": {
-    "ktc": 76,
+  "Ashton Dulin": {
+    "ktc": 82,
     "action": "Trade Asset",
-    "notes": "Live Consensus Value: 76 pts"
+    "notes": "Live Consensus Value: 82 pts"
+  },
+  "Noah Fant": {
+    "ktc": 81,
+    "action": "Trade Asset",
+    "notes": "Live Consensus Value: 81 pts"
+  },
+  "Jaleel McLaughlin": {
+    "ktc": 79,
+    "action": "Trade Asset",
+    "notes": "Live Consensus Value: 79 pts"
+  },
+  "Devontez Walker": {
+    "ktc": 77,
+    "action": "Trade Asset",
+    "notes": "Live Consensus Value: 77 pts"
+  },
+  "Anthony Gould": {
+    "ktc": 75,
+    "action": "Trade Asset",
+    "notes": "Live Consensus Value: 75 pts"
+  },
+  "Kendrick Bourne": {
+    "ktc": 74,
+    "action": "Trade Asset",
+    "notes": "Live Consensus Value: 74 pts"
+  },
+  "Joe Fagnano": {
+    "ktc": 74,
+    "action": "Trade Asset",
+    "notes": "Live Consensus Value: 74 pts"
   },
   "Marvin Mims Jr.": {
-    "ktc": 76,
+    "ktc": 74,
     "action": "Trade Asset",
-    "notes": "Live Consensus Value: 76 pts"
+    "notes": "Live Consensus Value: 74 pts"
   },
-  "Darnell Mooney": {
-    "ktc": 76,
+  "Isaiah Bond": {
+    "ktc": 74,
     "action": "Trade Asset",
-    "notes": "Live Consensus Value: 76 pts"
+    "notes": "Live Consensus Value: 74 pts"
   },
-  "Riley Leonard": {
-    "ktc": 73,
+  "Eli Heidenreich": {
+    "ktc": 72,
     "action": "Trade Asset",
-    "notes": "Live Consensus Value: 73 pts"
+    "notes": "Live Consensus Value: 72 pts"
   },
-  "Jack Strand": {
+  "Isaiah Williams": {
+    "ktc": 72,
+    "action": "Trade Asset",
+    "notes": "Live Consensus Value: 72 pts"
+  },
+  "Dawson Knox": {
     "ktc": 71,
     "action": "Trade Asset",
     "notes": "Live Consensus Value: 71 pts"
   },
-  "Taylen Green": {
-    "ktc": 70,
-    "action": "Trade Asset",
-    "notes": "Live Consensus Value: 70 pts"
-  },
   "Elijah Mitchell": {
-    "ktc": 69,
+    "ktc": 66,
     "action": "Trade Asset",
-    "notes": "Live Consensus Value: 69 pts"
+    "notes": "Live Consensus Value: 66 pts"
   },
-  "Joe Flacco": {
-    "ktc": 69,
-    "action": "Trade Asset",
-    "notes": "Live Consensus Value: 69 pts"
-  },
-  "Brashard Smith": {
-    "ktc": 69,
-    "action": "Trade Asset",
-    "notes": "Live Consensus Value: 69 pts"
-  },
-  "Tahj Brooks": {
-    "ktc": 67,
-    "action": "Trade Asset",
-    "notes": "Live Consensus Value: 67 pts"
-  },
-  "Carson Wentz": {
-    "ktc": 65,
-    "action": "Trade Asset",
-    "notes": "Live Consensus Value: 65 pts"
-  },
-  "Zach Ertz": {
+  "Luke Musgrave": {
     "ktc": 63,
     "action": "Trade Asset",
     "notes": "Live Consensus Value: 63 pts"
   },
-  "Jalen Nailor": {
-    "ktc": 62,
-    "action": "Trade Asset",
-    "notes": "Live Consensus Value: 62 pts"
-  },
-  "Jake Tonges": {
+  "Camden Brown": {
     "ktc": 60,
     "action": "Trade Asset",
     "notes": "Live Consensus Value: 60 pts"
   },
-  "Anthony Gould": {
-    "ktc": 58,
+  "Behren Morton": {
+    "ktc": 60,
     "action": "Trade Asset",
-    "notes": "Live Consensus Value: 58 pts"
+    "notes": "Live Consensus Value: 60 pts"
   },
-  "Colbie Young": {
-    "ktc": 58,
+  "Jaydon Blue": {
+    "ktc": 57,
     "action": "Trade Asset",
-    "notes": "Live Consensus Value: 58 pts"
+    "notes": "Live Consensus Value: 57 pts"
   },
-  "George Holani": {
+  "Jalen Royals": {
     "ktc": 56,
     "action": "Trade Asset",
     "notes": "Live Consensus Value: 56 pts"
   },
-  "Jaylin Lane": {
-    "ktc": 56,
-    "action": "Trade Asset",
-    "notes": "Live Consensus Value: 56 pts"
-  },
-  "Elijah Higgins": {
+  "Jack Strand": {
     "ktc": 55,
     "action": "Trade Asset",
     "notes": "Live Consensus Value: 55 pts"
   },
-  "Andrei Iosivas": {
-    "ktc": 55,
+  "Zach Ertz": {
+    "ktc": 50,
     "action": "Trade Asset",
-    "notes": "Live Consensus Value: 55 pts"
+    "notes": "Live Consensus Value: 50 pts"
   },
-  "Ashton Dulin": {
-    "ktc": 52,
+  "Emari Demercado": {
+    "ktc": 50,
     "action": "Trade Asset",
-    "notes": "Live Consensus Value: 52 pts"
+    "notes": "Live Consensus Value: 50 pts"
   },
-  "Ben Sinnott": {
-    "ktc": 48,
+  "Tahj Brooks": {
+    "ktc": 50,
     "action": "Trade Asset",
-    "notes": "Live Consensus Value: 48 pts"
+    "notes": "Live Consensus Value: 50 pts"
   },
-  "Gregory Desrosiers": {
-    "ktc": 46,
+  "Darnell Mooney": {
+    "ktc": 49,
     "action": "Trade Asset",
-    "notes": "Live Consensus Value: 46 pts"
+    "notes": "Live Consensus Value: 49 pts"
   },
-  "Spencer Rattler": {
-    "ktc": 44,
+  "Lan Larison": {
+    "ktc": 47,
     "action": "Trade Asset",
-    "notes": "Live Consensus Value: 44 pts"
+    "notes": "Live Consensus Value: 47 pts"
   },
-  "Davis Mills": {
-    "ktc": 43,
+  "John Metchie III": {
+    "ktc": 47,
     "action": "Trade Asset",
-    "notes": "Live Consensus Value: 43 pts"
+    "notes": "Live Consensus Value: 47 pts"
   },
-  "Tanner Koziol": {
-    "ktc": 42,
+  "Dillon Gabriel": {
+    "ktc": 40,
     "action": "Trade Asset",
-    "notes": "Live Consensus Value: 42 pts"
+    "notes": "Live Consensus Value: 40 pts"
   },
-  "Garrett Nussmeier": {
-    "ktc": 41,
+  "Cole Payton": {
+    "ktc": 39,
     "action": "Trade Asset",
-    "notes": "Live Consensus Value: 41 pts"
+    "notes": "Live Consensus Value: 39 pts"
   },
   "Calvin Austin III": {
-    "ktc": 41,
+    "ktc": 37,
     "action": "Trade Asset",
-    "notes": "Live Consensus Value: 41 pts"
+    "notes": "Live Consensus Value: 37 pts"
   },
-  "Justin Joly": {
-    "ktc": 39,
-    "action": "Trade Asset",
-    "notes": "Live Consensus Value: 39 pts"
-  },
-  "Isaac Guerendo": {
-    "ktc": 39,
-    "action": "Trade Asset",
-    "notes": "Live Consensus Value: 39 pts"
-  },
-  "Will Levis": {
-    "ktc": 38,
-    "action": "Trade Asset",
-    "notes": "Live Consensus Value: 38 pts"
-  },
-  "Stetson Bennett IV": {
+  "Taylen Green": {
     "ktc": 36,
     "action": "Trade Asset",
     "notes": "Live Consensus Value: 36 pts"
   },
-  "Lan Larison": {
+  "Davis Mills": {
     "ktc": 35,
     "action": "Trade Asset",
     "notes": "Live Consensus Value: 35 pts"
   },
-  "Cole Payton": {
+  "Jarquez Hunter": {
+    "ktc": 34,
+    "action": "Trade Asset",
+    "notes": "Live Consensus Value: 34 pts"
+  },
+  "Carson Wentz": {
     "ktc": 33,
     "action": "Trade Asset",
     "notes": "Live Consensus Value: 33 pts"
   },
-  "Sam Howell": {
+  "Xavier Restrepo": {
+    "ktc": 33,
+    "action": "Trade Asset",
+    "notes": "Live Consensus Value: 33 pts"
+  },
+  "Chris Brooks": {
     "ktc": 32,
     "action": "Trade Asset",
     "notes": "Live Consensus Value: 32 pts"
   },
+  "Erick All Jr.": {
+    "ktc": 29,
+    "action": "Trade Asset",
+    "notes": "Live Consensus Value: 29 pts"
+  },
+  "Brashard Smith": {
+    "ktc": 28,
+    "action": "Trade Asset",
+    "notes": "Live Consensus Value: 28 pts"
+  },
+  "Sam Howell": {
+    "ktc": 27,
+    "action": "Trade Asset",
+    "notes": "Live Consensus Value: 27 pts"
+  },
   "Mitchell Evans": {
-    "ktc": 30,
+    "ktc": 26,
     "action": "Trade Asset",
-    "notes": "Live Consensus Value: 30 pts"
+    "notes": "Live Consensus Value: 26 pts"
   },
-  "Joe Fagnano": {
-    "ktc": 27,
+  "Tyler Badie": {
+    "ktc": 25,
     "action": "Trade Asset",
-    "notes": "Live Consensus Value: 27 pts"
-  },
-  "Dillon Gabriel": {
-    "ktc": 27,
-    "action": "Trade Asset",
-    "notes": "Live Consensus Value: 27 pts"
-  },
-  "Khalil Herbert": {
-    "ktc": 24,
-    "action": "Trade Asset",
-    "notes": "Live Consensus Value: 24 pts"
-  },
-  "Daniel Bellinger": {
-    "ktc": 24,
-    "action": "Trade Asset",
-    "notes": "Live Consensus Value: 24 pts"
-  },
-  "Gardner Minshew II": {
-    "ktc": 22,
-    "action": "Trade Asset",
-    "notes": "Live Consensus Value: 22 pts"
-  },
-  "Eli Heidenreich": {
-    "ktc": 20,
-    "action": "Trade Asset",
-    "notes": "Live Consensus Value: 20 pts"
-  },
-  "Dylan Laube": {
-    "ktc": 19,
-    "action": "Trade Asset",
-    "notes": "Live Consensus Value: 19 pts"
-  },
-  "Jimmy Garoppolo": {
-    "ktc": 19,
-    "action": "Trade Asset",
-    "notes": "Live Consensus Value: 19 pts"
-  },
-  "Camden Brown": {
-    "ktc": 18,
-    "action": "Trade Asset",
-    "notes": "Live Consensus Value: 18 pts"
-  },
-  "Quinn Ewers": {
-    "ktc": 18,
-    "action": "Trade Asset",
-    "notes": "Live Consensus Value: 18 pts"
+    "notes": "Live Consensus Value: 25 pts"
   },
   "Jarrett Stidham": {
-    "ktc": 16,
+    "ktc": 23,
     "action": "Trade Asset",
-    "notes": "Live Consensus Value: 16 pts"
+    "notes": "Live Consensus Value: 23 pts"
   },
-  "Emari Demercado": {
-    "ktc": 16,
+  "Dylan Laube": {
+    "ktc": 21,
     "action": "Trade Asset",
-    "notes": "Live Consensus Value: 16 pts"
+    "notes": "Live Consensus Value: 21 pts"
   },
-  "Pierre Strong Jr.": {
-    "ktc": 11,
+  "Stetson Bennett IV": {
+    "ktc": 18,
     "action": "Trade Asset",
-    "notes": "Live Consensus Value: 11 pts"
+    "notes": "Live Consensus Value: 18 pts"
   },
-  "Michael Trigg": {
-    "ktc": 9,
+  "Garrett Nussmeier": {
+    "ktc": 14,
     "action": "Trade Asset",
-    "notes": "Live Consensus Value: 9 pts"
+    "notes": "Live Consensus Value: 14 pts"
   },
-  "Devontez Walker": {
-    "ktc": 8,
+  "Will Levis": {
+    "ktc": 12,
     "action": "Trade Asset",
-    "notes": "Live Consensus Value: 8 pts"
-  },
-  "Joshua Dobbs": {
-    "ktc": 6,
-    "action": "Trade Asset",
-    "notes": "Live Consensus Value: 6 pts"
+    "notes": "Live Consensus Value: 12 pts"
   }
 }
